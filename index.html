@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="color-scheme" content="only light"/><meta name="supported-color-schemes" content="light"/><script>document.documentElement.classList.add("awaiting-open");if("scrollRestoration" in history)history.scrollRestoration="manual";</script><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>Minnie &amp; Piyush</title><meta content="Minnie &amp; Piyush" property="og:title"/><meta content="You are invited to celebrate with Minnie &amp; Piyush." name="description"/><meta content="You are invited to celebrate with Minnie &amp; Piyush." property="og:description"/>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&amp;family=Cinzel:wght@500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Great+Vibes&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--pink:#fbdfe9;--pinkd:#e397b6;--sage:#b9cdb4;--sagd:#7aa07c;--cream:#fbf5ea;--ink:#4a3a3f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600}
+.script{font-family:'Great Vibes',cursive}
+.pv{position:fixed;top:0;left:0;right:0;z-index:99;background:#7aa07c;color:#fff;text-align:center;font-size:12px;padding:5px;letter-spacing:.08em}
+#intro{position:fixed;inset:0;z-index:60;background:#f6ede1;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:opacity 1.4s ease .6s,transform 2s cubic-bezier(.2,.7,.2,1),visibility 0s 2s}
+#intro .art{position:absolute;top:0;left:50%;width:max(100vw,calc(100svh*.5625));aspect-ratio:675/1200;transform:translateX(-50%);animation:artin 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes artin{from{opacity:0;transform:translateX(-50%) scale(1.06)}to{opacity:1;transform:translateX(-50%)}}
+#intro .art img.bg{position:absolute;inset:0;width:100%;height:100%}
+.bell{position:absolute;transform-origin:50% 2%;animation:swing 3.4s ease-in-out infinite alternate;will-change:transform}
+@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+#intro.gone .bell{animation:swing .6s ease-in-out infinite alternate}
+#intro .art:after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.45) 50%,transparent 60%);background-size:250% 100%;animation:sheen 5s ease-in-out 1.5s infinite;mix-blend-mode:soft-light;pointer-events:none}
+@keyframes sheen{from{background-position:130% 0}to{background-position:-130% 0}}
+#intro .in{position:relative}
+#intro.gone{opacity:0;transform:scale(1.18);visibility:hidden;pointer-events:none}
+#intro .in{margin-top:-4vh;padding:22px 24px;background:rgba(252,248,240,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:24px;border:1px solid rgba(198,168,120,.35);box-shadow:0 12px 35px rgba(113,100,87,.15);max-width:380px;margin-left:auto;margin-right:auto;transition:transform 1.2s,opacity .9s}
+#intro.gone .in{transform:translateY(-26px);opacity:0}
+#intro .cute{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:#6a9470;margin:4px 0 0}
+#intro .sub{margin:0;color:#7d6a70}
+#intro .names{font-family:'Great Vibes',cursive;font-size:52px;color:#e397b6;line-height:1.1;margin:12px 0;text-shadow:0 1px 10px rgba(246,237,225,.95)}
+#intro .tap{margin-top:22px;font-size:13px;color:#6f9a72;letter-spacing:.18em;text-transform:uppercase;animation:blink 2.2s infinite;font-weight:500}
+@keyframes blink{50%{opacity:.35}}
+.hero{position:relative;min-height:min(88svh,780px);overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 22px 30px;background:linear-gradient(180deg,#fde4ee 0%,#fbf0e6 55%,#e3ecdc 100%)}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.7),transparent 65%);top:20%;left:50%;transform:translateX(-50%);animation:breathe 7s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:translateX(-50%) scale(1.15);opacity:.6}}
+.hero>*{position:relative;z-index:1}
+@keyframes kb{to{transform:scale(1.08) translateY(-1%)}}
+.hero .sub,.hero .script{opacity:0;transform:translateY(22px);filter:blur(6px)}
+body.open .hero .sub,body.open .hero .script{animation:rise 1.5s cubic-bezier(.22,1,.36,1) forwards}
+body.open .hero .sub:nth-child(1){animation-delay:1s}body.open .hero .script:nth-child(2){animation-delay:1.4s}body.open .hero .amp{animation-delay:1.8s}body.open .hero .script:nth-child(4){animation-delay:2.1s}body.open .hero .sub:nth-child(5){animation-delay:2.6s}
+@keyframes rise{to{opacity:1;transform:none;filter:none}}
+.hero .script{text-shadow:0 2px 14px rgba(251,245,234,.9)}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;color:#c9a35a;margin-bottom:6px}.orn i{display:block;width:70px;height:1.5px;background:linear-gradient(90deg,transparent,#c9a35a)}.orn i:last-child{transform:scaleX(-1)}.orn b{animation:spin 6s linear infinite;display:inline-block}@keyframes spin{to{transform:rotateY(360deg)}}
+.photo{transition:transform 1.6s cubic-bezier(.22,1,.36,1),box-shadow 1.6s}.fade.in .photo{animation:pop 1.6s cubic-bezier(.22,1,.36,1) both}
+@keyframes pop{from{transform:scale(.88) translateY(20px);clip-path:inset(35% 20% 0 20% round 200px)}to{transform:none;clip-path:inset(0 round 200px 200px 16px 16px)}}
+.scratchwrap{animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 8px rgba(249,217,229,.6),0 0 30px rgba(227,151,182,.3)}}
+#cd div{animation:float 4s ease-in-out infinite alternate}#cd div:nth-child(2){animation-delay:.4s}#cd div:nth-child(3){animation-delay:.8s}#cd div:nth-child(4){animation-delay:1.2s}
+@keyframes float{to{transform:translateY(-5px)}}
+.card.reveal-up:nth-of-type(even){transition-delay:.1s}
+.card{transition:box-shadow .6s,transform .6s}.card:hover{transform:translateY(-3px)}
+.div{position:relative;overflow:hidden}.div:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#fff,transparent);animation:shine 3.5s infinite}
+@keyframes shine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.hero .script{font-size:64px;color:var(--pinkd);line-height:1.1}
+.hero .amp{font-size:34px;color:var(--sagd)}
+.sub{letter-spacing:.25em;font-size:12px;text-transform:uppercase;margin:14px 0}
+section{padding:38px 22px;max-width:560px;margin:auto;text-align:center}
+h2{font-size:34px;color:var(--sagd);margin-bottom:6px}
+.div{width:90px;height:2px;margin:10px auto 22px;background:linear-gradient(90deg,transparent,var(--pinkd),transparent)}
+.card{background:rgba(255,255,255,.85);border:1.5px solid var(--sage);border-radius:18px;padding:22px 18px;box-shadow:0 8px 24px rgba(122,160,124,.12)}
+.fam{display:grid;gap:16px}
+.fam h3{font-size:24px;color:var(--pinkd)}
+.fam .n{font-size:21px;font-family:'Cormorant Garamond',serif;font-weight:600;margin:6px 0}
+.fam small{display:block;font-size:13px;opacity:.85;margin-top:6px;line-height:1.5}
+.story p{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.55;margin-bottom:14px}
+.photo{width:76%;margin:4px auto 20px;border-radius:200px 200px 16px 16px;border:6px solid #fff;box-shadow:0 10px 28px rgba(227,151,182,.3);display:block;aspect-ratio:3/4;object-fit:cover}
+#cd{display:flex;gap:10px;justify-content:center}
+#cd div{background:rgba(255,255,255,.85);border:1.5px solid var(--pink);border-radius:14px;width:74px;padding:12px 0}
+#cd b{display:block;font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--pinkd)}
+#cd span{font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+.scratchwrap{position:relative;width:280px;height:150px;margin:0 auto;border-radius:22px;overflow:hidden;border:2px solid var(--pinkd)}
+.rv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff}
+.rv b{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--sagd)}
+canvas{position:absolute;inset:0;touch-action:none;width:100%;height:100%}
+.ev{text-align:left;margin-bottom:14px}
+.ev h3{font-size:26px;color:var(--pinkd)}
+.ev .q{font-size:14px;color:var(--sagd);font-style:italic}
+.ev p{font-size:15px;margin-top:4px;line-height:1.5}.ev .t{font-weight:500}
+.btns{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 17px;border-radius:30px;background:#d3e5ce;color:#44524a;border:1.5px solid #b9d3b3!important;text-decoration:none;font-size:13px;border:0;font-family:inherit;cursor:pointer}
+.btn.alt{background:#fbd5e3;border-color:#f2b8cf!important}
+.day{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22px;color:var(--sagd);margin:24px 0 12px;border-bottom:1.5px solid var(--sage);padding-bottom:6px}
+textarea,input{width:100%;padding:12px;border:1.5px solid var(--sage);border-radius:12px;font-family:inherit;font-size:15px;margin-bottom:10px;background:#fff}
+.hp{display:none}
+.wish{background:rgba(255,255,255,.9);border-radius:14px;padding:12px 14px;margin-top:10px;text-align:left;border-left:4px solid var(--pinkd);font-size:14px;line-height:1.5;white-space:pre-wrap}
+.wish b{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--sagd);display:block}
+#ws{font-size:13px;margin-top:8px;color:var(--sagd)}
+footer{padding:20px 20px 36px;text-align:center;font-size:13px;letter-spacing:.1em}
+.petal{position:fixed;bottom:-20px;width:9px;height:9px;border-radius:50%;z-index:70;pointer-events:none;box-shadow:0 0 10px currentColor;animation:rise2 6s ease-in forwards}
+@keyframes rise2{0%{opacity:0;transform:translateY(0)}15%{opacity:.9}to{opacity:0;transform:translateY(-70vh) translateX(30px)}}
+.reveal-up,.fade{opacity:0;transform:translateY(26px);transition:opacity 1.2s cubic-bezier(.22,1,.36,1),transform 1.2s cubic-bezier(.22,1,.36,1)}
+.in{opacity:1!important;transform:none!important}
+
+.hero .fadeb{display:block;position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,var(--cream));z-index:1}
+.ev{text-align:center}.btns{justify-content:center}.btn{min-width:150px;text-align:center}
+.card.ev{padding:22px 18px 20px}.ev h3{margin-bottom:2px}.ev p{margin-top:6px}.ev .t{color:var(--ink)}
+.day{text-align:center;text-transform:none;letter-spacing:.02em}
+.fam .card{text-align:center}
+.reveal-up:nth-of-type(odd){transform:translate(-26px,26px)}.reveal-up:nth-of-type(even){transform:translate(26px,26px)}
+.btn{animation:pulse 3.2s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(185,205,180,.45)}}
+.names,.hero .script{background-size:200% auto}
+body.open h2{background:linear-gradient(90deg,var(--sagd),var(--pinkd),var(--sagd));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:200% center}}
+.photo{animation:sway 7s ease-in-out infinite alternate}@keyframes sway{to{transform:translateY(-6px) rotate(.8deg)}}
+.fade.in .photo{animation:pop 1.6s cubic-bezier(.22,1,.36,1) both,sway 7s ease-in-out 1.6s infinite alternate}
+.hint{font-size:14px;margin:-2px 0 16px;color:var(--sagd)}
+.pt{position:fixed;z-index:80;pointer-events:none;width:14px;height:20px;border-radius:80% 0 80% 0;opacity:0;will-change:transform,opacity}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) rotate(0) scale(.4)}35%{opacity:1;transform:translate(var(--bx),var(--by)) rotate(var(--br)) scale(1.1)}100%{opacity:.9;transform:translate(calc(var(--bx)*1.3 + var(--dx)),105vh) rotate(calc(var(--br)*3)) scale(1)}}
+@keyframes fall{0%{opacity:0;transform:translate(0,-6vh) rotate(0)}10%{opacity:.95}100%{opacity:.85;transform:translate(var(--dx),108vh) rotate(var(--br))}}
+#unlock .fade,#unlock .reveal-up{will-change:transform}
+.script,#intro .names,.hero .script{font-family:'Cormorant Garamond',serif!important;font-style:italic;font-weight:600;letter-spacing:.01em}
+#intro .names{font-size:56px}.hero .script{font-size:68px}.hero .amp{font-size:38px}
+.dress{margin:12px auto 2px;display:inline-flex;flex-direction:column;align-items:center;gap:6px;padding:10px 18px 12px;border-radius:16px;background:linear-gradient(135deg,#fdeaf1,#fbf6dc);border:1.5px dashed #e8b4ca;position:relative;overflow:hidden}
+.dress:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.8) 50%,transparent 65%);transform:translateX(-120%);animation:shine 4s ease-in-out infinite}
+.dress .dl{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#a07f8e}
+.dress b{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;color:#d98bab}
+.dress .sw{display:flex;gap:8px}.dress .sw i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.12);animation:float 2.4s ease-in-out infinite alternate}.dress .sw i:nth-child(2){animation-delay:.6s}
+.dress.trad{background:linear-gradient(135deg,#fbf4e2,#fdeef3)}.dress.trad b{color:#b99654}
+.dress .gm{color:#d4b06a;font-size:15px;animation:spin 6s linear infinite;display:inline-block}
+.hero .logo{order:-1;width:min(17vw,66px);height:auto;margin-bottom:14px;opacity:0;transform:scale(.9) translateY(14px);filter:drop-shadow(0 2px 6px rgba(200,160,70,.35))}
+body.open .hero .logo{animation:rise 1.6s cubic-bezier(.22,1,.36,1) .5s forwards,logofloat 6s ease-in-out 2.2s infinite alternate}
+@keyframes logofloat{to{transform:translateY(-6px)}}
+.tl{position:relative;padding-left:26px}
+.thread{position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:rgba(201,163,90,.22);border-radius:2px}
+.thread i{position:absolute;left:0;top:0;width:100%;height:calc(var(--p,0)*100%);background:linear-gradient(180deg,#e4c987,#d9a95d);border-radius:2px;box-shadow:0 0 10px rgba(228,201,135,.9)}
+.thread i:after{content:"";position:absolute;left:-5px;bottom:-6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #e0b869;box-shadow:0 0 12px 3px rgba(228,201,135,.8)}
+.dayblk{position:relative;border-radius:24px;padding:4px 10px 12px;margin:0 -10px 18px}
+.d0{background:linear-gradient(180deg,#fdeaf1,rgba(253,234,241,0))}
+.d1{background:linear-gradient(180deg,#e6f0e1,rgba(230,240,225,0))}
+.d2{background:linear-gradient(180deg,#fdeaf1,#eef4ea)}
+.dayblk .day{margin-top:14px}
+.card.ev{position:relative}
+.card.ev:before{content:"";position:absolute;left:-30px;top:30px;width:10px;height:10px;border-radius:50%;background:#e8dfd0;border:2px solid #fbf5ea;transition:all .9s .3s}
+.card.ev.in:before{background:#e0b869;box-shadow:0 0 0 4px rgba(224,184,105,.25),0 0 14px 3px rgba(228,201,135,.9);animation:beat 2.6s ease-in-out 1.2s infinite}
+@keyframes beat{50%{box-shadow:0 0 0 7px rgba(224,184,105,.12),0 0 18px 4px rgba(228,201,135,.8)}}
+.card.ev.in{box-shadow:0 10px 28px rgba(224,184,105,.25)}
+
+.tl{position:relative;padding-left:30px}
+.thread{position:absolute;left:11px;top:22px;width:2px;height:0;background:rgba(201,163,90,.28);border-radius:2px}
+.thread i{position:absolute;left:0;top:0;width:100%;height:calc(var(--p,0)*100%);background:linear-gradient(180deg,#ecd28f,#d9a95d);border-radius:2px;box-shadow:0 0 8px rgba(228,201,135,.8)}
+.thread i:after{content:"";position:absolute;left:-5px;bottom:-6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #e0b869;box-shadow:0 0 12px 3px rgba(228,201,135,.8)}
+.dayblk,.dayblk.d0,.dayblk.d1,.dayblk.d2{background:none;padding:0;margin:0 0 6px;border-radius:0}
+.dayblk:before{display:none}
+.dayblk .day{position:relative;margin:6px 0 14px;padding:10px 12px;border:1.5px solid;border-radius:14px;font-size:21px;text-align:center;color:#5d7f60}
+.d0 .day{background:#fde7ef;border-color:#f3bfd2}
+.d1 .day{background:#e3eedd;border-color:#bdd5b6}
+.d2 .day{background:linear-gradient(90deg,#fde7ef,#e3eedd);border-color:#d6cfc0}
+.dayblk .day:before{content:"";position:absolute;left:-27px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#e0b869;border:3px solid #fbf5ea;box-shadow:0 0 0 2px #e0b869}
+.card.ev{margin:0 0 16px;width:100%}
+.card.ev:before{left:-24px;top:28px;width:10px;height:10px;margin:0}
+.closing{max-width:none;margin:30px 0 0;padding:46px 22px 40px;background:linear-gradient(180deg,#fbf5ea,#fde7ef 45%,#e3eedd);position:relative;overflow:hidden}
+.closing .clogo{width:min(20vw,78px);height:auto;display:block;margin:0 auto 14px;filter:drop-shadow(0 2px 6px rgba(200,160,70,.35));animation:logofloat 6s ease-in-out infinite alternate}
+.closing .cmsg{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:30px;line-height:1.25;color:#e397b6;max-width:300px;margin:0 auto 10px}
+.closing .cnames{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#6f9a72}
+
+.dayblk .day{display:grid;grid-template-columns:1fr 1.5ch 1fr;column-gap:.4em;align-items:baseline;text-align:left}
+.day .dw{text-align:right}.day .dn{text-align:center}.day .dm{text-align:left}
+.btn.alt{background:#fdeaf1;border-color:#f8d3e1!important;color:#5d4a52}
+.btn{background:#e4f0e0;border-color:#cfe3c9!important}
+.d0 .day{background:#fff1f6;border-color:#f8d6e3}
+.d2 .day{background:linear-gradient(90deg,#fff1f6,#e9f2e5)}
+.dress{background:linear-gradient(135deg,#fff3f7,#fdf9e6);border-color:#f3cddc}
+#intro .names,.hero .script,.closing .cmsg{color:#ec9fbd}
+.hero{background:linear-gradient(180deg,#fff0f5 0%,#fbf0e6 55%,#e8f0e2 100%)}
+.card.ev h3,.fam h3,#cd b{color:#ea9cbb}
+
+.dayblk .day{display:flex;flex-direction:column;align-items:center;gap:0;padding:8px 12px 10px;text-align:center;line-height:1.05}
+.day .dw,.day .dm{display:block;text-align:center;font-family:Jost,sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#7aa07c;font-weight:500}
+.day .dn{display:block;font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600;color:#7aa07c;margin:2px 0 3px;line-height:1}
+.day .dw{order:1}.day .dn{order:2}.day .dm{order:3}
+
+.btn{animation:none!important;box-shadow:none!important;border-width:1px!important}
+.card,.ev,.dayblk .day{box-shadow:0 4px 14px rgba(122,160,124,.07)!important}
+.dayblk .day{border-width:1px!important}
+.tl [class*=dot],.tl [class*=node],.tl [class*=mk]{box-shadow:0 0 6px 1px rgba(228,201,135,.45)!important}
+
+.lotus{display:flex;justify-content:center;margin:2px auto 12px}
+.lotus svg{overflow:visible}
+.lotus .lf{fill:#cfe2c8;opacity:.9}
+.lotus .lp{transform-box:fill-box;transform-origin:50% 100%;transform:rotate(0deg) scale(.05);opacity:0}
+.lotus .lp path{fill:#fde9f0;stroke:#ecb4c9;stroke-width:1.2}
+.lotus .lp.lo path{fill:#fbdce8}
+.lotus .lc{fill:#e4c987;opacity:0}
+.fade.in .lotus .lp{animation:lbloom 2.2s cubic-bezier(.22,1,.36,1) var(--d) forwards}
+.fade.in .lotus .lc{animation:lcf 1s ease 1.6s forwards}
+.fade.in .lotus svg{animation:lfloat 6s ease-in-out 3s infinite alternate}
+@keyframes lbloom{from{transform:rotate(0deg) scale(.05);opacity:0}to{transform:rotate(var(--a)) scale(1);opacity:1}}
+@keyframes lcf{to{opacity:1}}
+@keyframes lfloat{to{transform:translateY(-3px)}}
+.lotus{margin:0 auto 22px!important}
+.fam{position:relative}
+.knot{display:flex;justify-content:center;margin:-4px 0 -4px}
+.knot svg{overflow:visible}
+.knot path{fill:none;stroke:#e4c987;stroke-width:1.6;stroke-linecap:round}
+.knot .kt{stroke-dasharray:260;stroke-dashoffset:260}
+.knot .kl{stroke-dasharray:90;stroke-dashoffset:90;stroke:#ecb4c9}
+.fade.in .knot .kt{animation:kdraw 2.6s ease 1.2s forwards}
+.fade.in .knot .kl{animation:kdraw 1.4s ease 3.4s forwards}
+@keyframes kdraw{to{stroke-dashoffset:0}}
+
+.lotus{display:none!important}
+.rlotus{display:flex;justify-content:center;margin:0 auto 20px}
+.rlotus svg{overflow:visible;filter:drop-shadow(0 6px 8px rgba(227,151,182,.18))}
+.rlotus .pfa{fill:url(index.html)}.rlotus .pfb{fill:url(index.html)}.rlotus .pfc{fill:url(index.html)}.rlotus .pfd{fill:url(index.html)}.rlotus .pfe{fill:url(index.html)}
+.rlotus .lpt>path:first-child{stroke:rgba(236,160,190,.55);stroke-width:.8}
+.rlotus .pv{fill:none;stroke:rgba(224,140,175,.35);stroke-width:.7}
+.rlotus .stam{opacity:0}
+
+.rlotus{margin:-10px auto 4px!important}
+.rlotus .rl{position:relative;width:250px;height:250px;margin:0 auto}
+.rlotus .rl img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform-origin:50% 88%;filter:saturate(.82) brightness(1.04) drop-shadow(0 8px 10px rgba(227,151,182,.18))}
+
+.card.ev.diya.lit::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;animation:diyaIn 4.2s ease-in-out infinite}@keyframes diyaIn{0%,100%{box-shadow:inset 0 0 28px 6px rgba(244,205,120,.34)}50%{box-shadow:inset 0 0 46px 12px rgba(244,205,120,.55)}}
+.card.ev.diya{transition:box-shadow 1.6s ease,background 1.6s ease;position:relative}
+.card.ev.diya.lit{background:linear-gradient(180deg,#fffaf0,#fff 70%)!important;animation:diya 4.2s ease-in-out infinite}
+@keyframes diya{0%,100%{box-shadow:0 0 22px 4px rgba(244,214,140,.38),0 0 60px 14px rgba(250,226,170,.22)}45%{box-shadow:0 0 30px 7px rgba(244,214,140,.5),0 0 76px 20px rgba(250,226,170,.3)}70%{box-shadow:0 0 24px 5px rgba(244,214,140,.4),0 0 64px 16px rgba(250,226,170,.24)}}
+.card.ev.diya.lit{background:radial-gradient(ellipse at 50% 0%,#fff1c9 0%,#fffaf0 45%,#fff 80%)!important;border-color:#ecd9a4!important}@keyframes diya{0%,100%{box-shadow:0 0 26px 6px rgba(240,200,110,.5),0 0 70px 18px rgba(248,218,150,.32)}50%{box-shadow:0 0 36px 10px rgba(240,200,110,.62),0 0 90px 26px rgba(248,218,150,.4)}}#mbtn{position:fixed;right:14px;bottom:16px;z-index:90;width:42px;height:42px;border-radius:50%;border:1px solid #cfe3c9;background:rgba(228,240,224,.92);align-items:center;justify-content:center;cursor:pointer;padding:0;box-shadow:0 2px 10px rgba(122,160,124,.15)}#mbtn.off .mw{display:none}#mbtn.off .mx{display:block!important}
+.hero{min-height:0!important;padding:38px 22px 34px!important}
+.hero:after{top:8%!important}
+.hero .fadeb{height:40px!important}
+section{padding:28px 22px!important}
+.div{margin:8px auto 16px!important}
+h2{margin-bottom:4px!important}
+.closing{margin-top:10px!important;padding:36px 22px 30px!important}
+footer{padding:14px 20px 26px!important}
+.fam{gap:12px!important}
+.story p{margin-bottom:12px!important}
+.rlotus{margin:-14px auto 0!important}
+.rlotus .rl{width:230px!important;height:230px!important;margin-bottom:-18px!important}
+.rlotus canvas{position:absolute;inset:0;width:100%;height:100%;filter:saturate(.82) brightness(1.04) drop-shadow(0 8px 10px rgba(227,151,182,.18))}html,body{overflow-x:hidden;max-width:100%}#intro .names{line-height:1.02;margin:10px 0}#intro .names .iamp{display:block;font-size:36px;color:#6f9a72;line-height:1.1;margin:2px 0}
+.dayblk .day{display:flex!important;flex-direction:column!important;align-items:center!important;gap:7px!important;line-height:1!important;padding:12px 12px 12px!important}
+.dayblk .day .dw,.dayblk .day .dm{line-height:1!important;margin:0!important}
+.dayblk .day .dn{line-height:1!important;margin:0!important;padding:0!important;font-size:42px!important}
+.venue{margin:14px 0 4px;padding:20px 16px 18px;border:1px solid #cfe3c9;border-radius:22px;background:#fff;text-align:center;box-shadow:0 4px 14px rgba(122,160,124,.07)}
+.venue .vk{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#7aa07c}
+.venue .vt{font-family:'Cormorant Garamond',serif;font-style:italic;color:#7aa07c;font-size:18px;margin:4px 0 6px}
+.venue h3{font-size:26px;color:#ea9cbb;margin:0 0 6px}
+.venue p{font-size:14px;line-height:1.5;margin:0 0 12px}
+.venue img{width:100%;border-radius:14px;display:block;border:1px solid #e6ddc9}
+.closing .regards{margin-top:18px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#8a6f78}
+.closing .regards b{display:block;font-style:normal;font-weight:600;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#b4893a;margin-top:6px}
+
+.card.ev{overflow:hidden;padding-top:0!important;border:1px solid #e3cf9b!important;box-shadow:0 0 0 4px #fff,0 0 0 5px #efe0b8,0 8px 20px rgba(190,150,80,.1)!important}
+.card.ev .scene{margin:0 -22px 14px;aspect-ratio:3/2;overflow:hidden;border-bottom:1px solid #efe0b8}
+.card.ev .scene img{width:100%;height:100%;object-fit:cover;display:block}
+.card.ev h3{font-family:'Playfair Display',serif!important;font-style:italic;font-weight:500!important}
+.pstrip{display:block;width:100%;max-width:340px;margin:6px auto 4px;opacity:.9;border-radius:10px}
+.names,.hero .names,.cnames,.closing .cmsg{font-family:'Playfair Display',serif!important}
+.names{font-style:italic}
+.venue h3{font-family:'Playfair Display',serif!important;font-style:italic}
+h2{font-family:'Playfair Display',serif!important;font-style:italic;font-weight:500!important}
+
+body{font-family:Lora,serif!important}
+.btn,.sub,.dw,.dm,.dl,.vk,.t,.cnames,.regards b,.rv small{font-family:Cinzel,serif!important}
+.t{font-weight:600;letter-spacing:.06em;font-size:15px}
+.sub{font-weight:500;letter-spacing:.2em}
+.dw,.dm{font-weight:600;letter-spacing:.32em}
+.btn{font-weight:600;letter-spacing:.06em;font-size:13px}
+#intro .names,.hero .script{font-family:'Playfair Display',serif!important;font-style:italic!important;font-weight:500!important}
+.story p{font-family:Lora,serif!important;font-size:17px!important;line-height:1.7!important;font-style:italic}
+.fam .n{font-family:'Playfair Display',serif!important;font-weight:500!important}
+.closing .cmsg{font-family:'Playfair Display',serif!important;font-weight:500!important;font-size:27px!important}
+.day .dn,#cd b,.rv b,.dress b,.venue .vt{font-family:'Playfair Display',serif!important;font-weight:500!important}
+#intro .cute,.closing .regards{font-family:'Playfair Display',serif!important}
+.card.ev .scene{margin:0 -18px 14px!important}
+.sub{letter-spacing:.13em!important;font-size:11.5px!important}.rv b{font-size:30px!important;white-space:nowrap}
+.gm{font-family:"DejaVu Sans",Arial,sans-serif!important}
+.dress .gm{display:none!important}
+.card.ev .scene{background:#fdf8ec;aspect-ratio:16/10!important;border-bottom:none!important;margin-bottom:2px!important}
+.card.ev .scene img{mix-blend-mode:multiply}
+.card.ev h3{margin-top:0!important}
+.card.ev .scene{background:#fef9ee!important}
+.card.ev .scene img{mix-blend-mode:normal!important;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.card.ev.scn{background:#f1b9a6 url(img/mehendi_art.jpg) center/cover no-repeat!important;aspect-ratio:736/1308;min-height:560px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:96px 20px 140px!important;border:1px solid #e3cf9b!important}
+.card.ev.scn h3{color:#7a2e43!important;font-size:30px!important;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.card.ev.scn p{color:#4a2430!important}
+.card.ev.scn .t{color:#5a2a38!important}
+.card.ev.scn .btn{background:rgba(255,255,255,.82)!important}
+.card.ev.scn .sdate{font-family:Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:600;color:#7a2e43;margin-bottom:6px}
+
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:6px 8px 10px;margin:0 -14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 88%;scroll-snap-align:center}
+.slide .card.ev.scn{margin:0!important;width:100%}
+.card.ev.scn.noart{background:linear-gradient(#fdf1f2,#f8e1e6 45%,#e6efdf)!important;padding:80px 20px 40px!important;justify-content:flex-start;position:relative}
+.card.ev.scn.noart .mot{width:78%;margin:0 auto;display:block;order:99;margin-top:auto;mix-blend-mode:multiply;opacity:.95}
+.sdots{display:flex;justify-content:center;gap:7px;margin:4px 0 2px}
+.sdots i{width:7px;height:7px;border-radius:50%;background:#e8d9b4;transition:.3s}
+.sdots i.on{background:#d4a94f;width:20px;border-radius:4px}
+.shint{text-align:center;font-family:Cinzel,serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#a58c93;margin:0 0 18px}
+.slides .reveal-up{opacity:1!important;transform:none!important}
+.card.ev.scn.noart .mot{mix-blend-mode:normal!important;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);width:86%!important;opacity:.9}
+.slide .card.ev.scn{aspect-ratio:3/5!important;min-height:0!important;padding:37% 22px 6%!important;justify-content:flex-start!important}
+.card.ev.scn.noart{padding:22% 18px 8%!important}
+.card.ev.scn.art-haldi{background:#fbf3d9 url(img/haldi_art.jpg) center/cover no-repeat!important;justify-content:center;border:1px solid #e3cf9b!important}
+.card.ev.scn.art-haldi h3{color:#8a4a12!important;font-size:30px!important}
+.card.ev.scn.art-haldi .sdate,.card.ev.scn.art-haldi .t{color:#8a4a12!important}
+.card.ev.scn.art-haldi .dress{background:rgba(255,255,255,.55)!important;border-color:#e8c46a!important}
+.card.ev.scn.art-haldi .dress b{color:#c2578a!important}
+.card.ev.scn.art-haldi .dress .dl{color:#8a6a2a!important}
+.card.ev.scn.art-haldi .btn{background:rgba(255,255,255,.88)!important}
+.slide .card.ev.scn.art-engagement{background:#f9e9e1 url(img/engagement_art.jpg) center/cover no-repeat!important;border:1px solid #e3cf9b!important}
+.card.ev.scn.art-engagement h3{color:#7a3a5a!important;font-size:32px!important}
+.card.ev.scn.art-engagement .sdate,.card.ev.scn.art-engagement .t{color:#7a3a5a!important}
+.card.ev.scn.art-engagement .btn{background:rgba(255,255,255,.9)!important}
+.slide .card.ev.scn.art-mandap{background:#f5e9d3 url(img/mandap_art.jpg) center/cover no-repeat!important;border:1px solid #e3cf9b!important}
+.card.ev.scn.art-mandap h3{color:#7a1f2e!important;font-size:31px!important}
+.card.ev.scn.art-mandap .sdate,.card.ev.scn.art-mandap .t{color:#7a1f2e!important}
+.card.ev.scn.art-mandap .btn{background:rgba(255,255,255,.9)!important}
+.slide .card.ev.scn.art-sangeet{background:#0e1a38 url(img/sangeet_art.jpg) center/cover no-repeat!important;border:1px solid #d9bf7a!important}
+.card.ev.scn.art-sangeet h3{color:#f6e2b0!important;font-size:32px!important;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.card.ev.scn.art-sangeet .sdate,.card.ev.scn.art-sangeet .t{color:#f1dfae!important}
+.card.ev.scn.art-sangeet .btn{background:rgba(255,255,255,.92)!important;color:#2a2f55!important}
+.slide .card.ev.scn.art-wedding{background:#f7ead8 url(img/wedding_art.jpg) center/cover no-repeat!important;border:1px solid #e3cf9b!important}
+.card.ev.scn.art-wedding h3{color:#8a2f3f!important;font-size:32px!important}
+.card.ev.scn.art-wedding .sdate,.card.ev.scn.art-wedding .t{color:#8a2f3f!important}
+.card.ev.scn.art-wedding .dress{background:rgba(255,255,255,.6)!important}
+.card.ev.scn.art-wedding .dress b{color:#a8731f!important}
+.card.ev.scn.art-wedding .btn{background:rgba(255,255,255,.92)!important}
+.slide .card.ev.scn.art-reception{background:#f6ece6 url(img/reception_art.jpg) center/cover no-repeat!important;border:1px solid #e3cf9b!important}
+.card.ev.scn.art-reception h3{color:#8a3a52!important;font-size:32px!important}
+.card.ev.scn.art-reception .sdate,.card.ev.scn.art-reception .t{color:#8a3a52!important}
+.card.ev.scn.art-reception .btn{background:rgba(255,255,255,.92)!important}
+.fam .n{white-space:normal!important;font-size:min(19px,4.6vw)!important;letter-spacing:0!important;line-height:1.4!important;overflow-wrap:break-word}
+#intro .tap{display:inline-block;margin-top:22px;padding:12px 30px;border-radius:999px;background:linear-gradient(180deg,#7fa882,#5c8962)!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.75);box-shadow:0 6px 16px rgba(70,110,76,.32),inset 0 1px 0 rgba(255,255,255,.3);font-weight:600;letter-spacing:.2em;animation:tapp 2.2s ease-in-out infinite!important;opacity:1!important}
+@keyframes tapp{0%,100%{transform:scale(1);box-shadow:0 6px 16px rgba(70,110,76,.32)}50%{transform:scale(1.05);box-shadow:0 8px 22px rgba(70,110,76,.45)}}
+
+.toparch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(100%,520px);pointer-events:none;z-index:0;opacity:.95}
+.wcard{position:relative;width:280px;margin:0 auto;border-radius:22px;border:1.5px solid var(--pinkd);background:#fff;padding:26px 12px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 8px 24px rgba(227,151,182,.18)}
+.wcard b{font-family:'Playfair Display',serif;font-weight:500;font-size:30px;color:var(--sagd);white-space:nowrap}
+.wcard span{font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#a58c93;margin-top:2px}
+.cbells{display:flex;justify-content:center;gap:26px;margin:2px 0 8px}
+.cbells img{width:34px;height:auto;transform-origin:50% 0;animation:swing 3.2s ease-in-out infinite alternate}
+.cbells img:nth-child(2){animation-delay:-1.1s}
+.cbells img:nth-child(3){animation-delay:-2s}
+.gcard{background:linear-gradient(180deg,#fffdf6,#fdf6e8)!important;border:1px solid #e3cf9b!important;border-radius:22px;overflow:hidden;position:relative;padding:26px 14px 130px!important;text-align:center;min-height:540px}
+.gcard .leaf{position:absolute;bottom:0;width:36%;pointer-events:none;opacity:.95;z-index:0}
+.gcard .gorn{position:absolute;bottom:12px;left:0;right:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;color:#c9a35a}
+.gcard .gorn i{display:block;width:44px;height:1.5px;background:linear-gradient(90deg,transparent,#c9a35a)}
+.gcard .gorn i:last-child{transform:scaleX(-1)}
+.gcard .gorn b{font-size:11px}
+.gcard .leaf.l{left:-8px}.gcard .leaf.r{right:-8px}
+.gcard.solo{min-height:440px;display:flex;flex-direction:column;justify-content:center}
+.gcard.solo .gorn{position:absolute;bottom:12px}
+.gcard .sdate{font-family:Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;font-weight:600;color:#8a6d3b;margin:16px 0 2px;position:relative;z-index:1}
+.gcard .sdate:first-of-type{margin-top:0}
+.gcard .fn{position:relative;z-index:1;padding:8px 6px 10px;border-bottom:1px dashed #e6d3a8}
+.gcard .fn:last-of-type{border-bottom:0}
+.gcard .fn h3{font-family:'Playfair Display',serif!important;font-style:italic;font-weight:500!important;font-size:26px!important;color:#a0506e!important;margin-bottom:2px}
+.gcard .fn .t{font-weight:600;letter-spacing:.06em;font-size:14px;color:#5d4a3a;margin-top:3px}
+.gcard .fn .v{font-size:13.5px;color:#6a5a4a;margin-top:2px}
+.gcard .fn h3,.gcard .fn .t,.gcard .fn .v,.gcard .sdate{text-shadow:0 1px 8px rgba(255,253,246,.95),0 0 3px rgba(255,253,246,.9)}
+.gcard .btns{margin-top:8px;gap:6px}
+.btn.sm{min-width:0!important;padding:7px 14px;font-size:11px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:16px;border:5px solid #fff;box-shadow:0 8px 22px rgba(122,160,124,.18);display:block;aspect-ratio:3/4}
+.gal img.wide{grid-column:1/-1;aspect-ratio:3/2}
+.sleaf{position:absolute;bottom:-6px;width:26%;pointer-events:none;opacity:.55}
+.sleaf.l{left:-14px}.sleaf.r{right:-14px}
+.nogift{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#8a6f78;margin-top:14px;line-height:1.5}
+.await{font-size:13.5px;color:#6a5a52;margin-top:14px;line-height:1.7}
+.cband{display:block;width:calc(100% + 44px);max-width:none;margin:26px -22px -30px;opacity:.95;-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}
+
+/* Content-fitted five-card layout, shared per-date calendar controls. */
+.slides{align-items:flex-start;transition:height .22s ease}
+.slide{display:flex;align-items:flex-start}
+.slide .gcard,.slide .gcard.solo{width:100%;height:427px;min-height:427px;aspect-ratio:auto;margin:0;display:flex;flex-direction:column;justify-content:flex-start;padding:24px 18px 28px!important}
+.gcard .date-group{flex:1;min-height:0;position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;width:100%}
+.gcard .date-group+.date-group{margin-top:20px;padding-top:16px;border-top:1px solid #e6d3a8}
+.gcard .sdate,.gcard .sdate:first-of-type{width:100%;margin:0 0 12px;line-height:1.5;font-size:12px;letter-spacing:.12em}
+.gcard .fn{width:100%;padding:10px 0 13px;margin:0;border-bottom:1px dashed #e6d3a8}
+.gcard .fn:last-of-type{border-bottom:0}
+.gcard .fn h3{font-size:25px!important;line-height:1.2;margin:0 0 5px}
+.gcard .fn .t{margin:0;font-size:13px;line-height:1.5}
+.gcard .fn .v{margin:3px 0 0;font-size:12.5px;line-height:1.45}
+.gcard .date-calendar{margin:auto 0 0;padding:8px 12px;font-size:11px;min-width:0;animation:none}
+.gcard .leaf{height:64px;width:auto;max-width:28%;object-fit:contain;opacity:.55}
+.gcard .gorn{bottom:6px}
+.hero .logo{width:74px;height:126px;object-fit:contain;margin:90px 0 18px;position:relative;z-index:1}
+.closing .clogo{width:74px;height:126px;object-fit:contain}
+@media(min-width:600px){.slide .gcard,.slide .gcard.solo{height:427px;min-height:427px}.hero .logo{width:82px;height:141px}}
+</style><link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;display=swap" rel="stylesheet"/><style id="aparna-name-font">:is(#aparna-name-priority,.client-name-font){font-family:"Dancing Script",cursive!important;font-weight:700!important;font-style:normal!important;text-transform:none!important;letter-spacing:normal!important}</style><style>/* Each of the five dates has one content-fitted celebration card. */</style><style>
+/* Equal compact cards with event-matched illustration and an opaque reading area. */
+.slide .gcard.event-art{padding:0!important;overflow:hidden;isolation:isolate;background:#fcf7ea}
+.gcard .event-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;z-index:0}
+.gcard.event-art .date-group{padding:55px 22px 22px;box-sizing:border-box;justify-content:flex-start;gap:0}
+.gcard .event-copy{width:100%;padding:12px 10px 13px;border-radius:12px;background:rgba(255,251,242,.96);box-sizing:border-box;box-shadow:0 3px 18px rgba(102,74,35,.05)}
+.gcard.event-art .fn{padding:2px 0 0;border:0}
+.gcard.event-art .fn+.fn{padding-top:12px;margin-top:10px;border-top:1px solid #dfcba7}
+.gcard.event-art .sdate{margin-bottom:10px!important;font-size:11px;letter-spacing:.07em}
+.gcard.event-art .fn h3{font-size:25px!important}
+.gcard.event-art .date-calendar{margin:auto 0 0;background:#fff9ed;box-shadow:0 2px 8px #84613729}
+.gcard.dark-art .event-copy{background:rgba(16,29,62,.96)}
+.gcard.dark-art .fn h3,.gcard.dark-art .fn .t,.gcard.dark-art .fn .v,.gcard.dark-art .sdate{color:#fff2c9!important;text-shadow:none}
+.gcard.double-art .event-backdrop{width:50%;object-position:left bottom}
+.gcard.double-art .second-art{left:50%;object-position:right bottom}
+.gcard.double-art .date-group{padding-top:42px}
+.gcard.double-art .event-copy{padding:12px 8px}
+.gcard.double-art .fn h3{font-size:23px!important}
+@media(min-width:600px){.gcard.event-art .date-group{padding:55px 54px 22px}.gcard.double-art .date-group{padding-top:42px}}
+</style><style>.gcard.baraat-art{background:#fff}.gcard.baraat-art .event-backdrop{top:auto;bottom:48px;height:230px;object-fit:contain}.gcard.baraat-art .date-group{padding-top:20px}.gcard.baraat-art .event-copy{padding-bottom:8px}.gcard.dark-art .fn h3{color:#fff2c9!important}</style><style>@media(min-width:600px){.gcard.event-art:not(.double-art):not(.baraat-art) .event-backdrop{object-fit:contain}} </style><style>@media(min-width:600px){.gcard.event-art:not(.double-art):not(.baraat-art):before{content:"";position:absolute;inset:-18px;background-image:var(--event-bg);background-size:cover;background-position:center bottom;filter:blur(14px);opacity:.48;z-index:0}.gcard.event-art:not(.double-art):not(.baraat-art) .event-backdrop{mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}}</style><style>
+/* Event words directly on the backdrop, without inner dialogue boxes. */
+.gcard.event-art .event-copy,.gcard.dark-art .event-copy{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
+.gcard.event-art .date-group{padding-top:58px}
+.gcard.event-art .fn h3,.gcard.event-art .fn .t,.gcard.event-art .fn .v,.gcard.event-art .sdate{color:#49392a;text-shadow:0 1px 3px #fffdf2,0 0 8px #fffdf2}
+.gcard.event-art .fn h3{color:#99536d}
+.gcard.dark-art .fn h3,.gcard.dark-art .fn .t,.gcard.dark-art .fn .v,.gcard.dark-art .sdate{color:#fff2c9!important;text-shadow:0 1px 4px #071424,0 0 8px #071424}
+.gcard.combined-art .date-group{padding-top:52px}
+.gcard.combined-art .fn+.fn{border:0;margin-top:9px;padding-top:9px}
+.gcard.combined-art .fn h3{font-size:24px!important}
+.gcard.baraat-art .date-group{padding-top:25px}
+@media(min-width:600px){.gcard.event-art .date-group{padding-top:58px}.gcard.combined-art .date-group{padding-top:52px}.gcard.baraat-art .date-group{padding-top:25px}}
+</style><style>.gcard.mandap-words .date-group,.gcard.phera-words .date-group{padding-top:112px}@media(min-width:600px){.gcard.mandap-words .date-group,.gcard.phera-words .date-group{padding-top:112px}}</style><style>
+/* Keep Mandap and Tika lettering wholly within each artwork's blank centre. */
+.gcard.mandap-words .date-group{padding-top:132px!important;padding-left:0;padding-right:0}
+.gcard.mandap-words .event-copy{width:58%;max-width:160px}
+.gcard.tika-words .date-group{padding-top:155px!important;padding-left:0;padding-right:0}
+.gcard.tika-words .event-copy{width:70%;max-width:210px}
+.gcard.mandap-words .date-calendar,.gcard.tika-words .date-calendar{margin-bottom:0}
+.gcard.mandap-words .sdate,.gcard.tika-words .sdate{letter-spacing:.025em;font-size:10px;line-height:1.4}
+</style><style id="opening-theme-cards">
+/* One opening-page theme and one reading grid across all celebration cards. */
+.slide .gcard.theme-card{height:560px;min-height:560px;padding:0!important;border:1px solid #d7bd82!important;border-radius:22px;background:#f6ede1 url(img/card-parchment.jpg) center/cover!important;box-shadow:0 4px 18px #80613c12!important;isolation:isolate}
+.theme-card:before{display:none!important}
+.theme-card .theme-decor{position:absolute;inset:0 0 auto;aspect-ratio:675/250;z-index:0;pointer-events:none}
+.theme-card .theme-arch{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.theme-card .theme-leaf{position:absolute;bottom:0;height:110px;width:auto;max-width:28%;opacity:.55;z-index:0;pointer-events:none}
+.theme-card .theme-leaf.left{left:-12px}.theme-card .theme-leaf.right{right:-12px}
+.theme-card .date-group{padding:106px 18px 20px;justify-content:flex-start;position:relative;z-index:1}
+.theme-card .event-copy{width:100%;padding:0;background:none;border:0;border-radius:0;box-shadow:none}
+.theme-card .sdate,.theme-card .sdate:first-of-type{margin:0 0 18px!important;line-height:1.2;letter-spacing:0;color:#6b512c;text-shadow:none}
+.theme-card .weekday{display:block;font-family:Jost,sans-serif;text-transform:uppercase;font-size:11px;font-weight:500;letter-spacing:.2em;margin-bottom:4px}
+.theme-card .date-main{display:block;font-family:'Playfair Display',serif;text-transform:none;font-size:23px;font-weight:600;line-height:1.25;letter-spacing:0;color:#6b512c}
+.theme-card .fn{padding:0;margin:0;border:0}
+.theme-card .fn+.fn{margin-top:12px;padding-top:12px;border-top:1px solid #cbb57b66}
+.theme-card .fn h3{font-family:'Playfair Display',serif!important;font-style:italic;font-weight:500!important;font-size:25px!important;line-height:1.15!important;color:#925469!important;margin:0 0 5px;text-shadow:none}
+.theme-card .fn .t{font-family:Jost,sans-serif;font-size:18px;font-weight:600;letter-spacing:.015em;line-height:1.3;color:#466c4c;margin:0;text-shadow:none}
+.theme-card .fn .v{font-family:Jost,sans-serif;font-size:13.5px;line-height:1.4;letter-spacing:0;color:#65544b;margin:5px 0 0;text-shadow:none}
+.theme-card .date-calendar{position:relative;z-index:1;min-height:42px;display:inline-flex;align-items:center;justify-content:center;margin:auto 0 0;padding:8px 17px;font-family:Jost,sans-serif;font-size:12px;letter-spacing:.035em;border:1px solid #a7b596;background:#f7f6eb;box-shadow:none;color:#48674a;animation:none}
+.theme-card.multiple-functions .sdate{margin-bottom:14px!important}
+.theme-card.multiple-functions .fn h3{font-size:22px!important}
+.theme-card.multiple-functions .fn .t{font-size:17px}
+.theme-card.multiple-functions .fn .v{font-size:12.5px;line-height:1.35;margin-top:3px}
+.theme-card.multiple-functions .fn+.fn{margin-top:10px;padding-top:10px}
+@media(min-width:600px){.theme-card .date-group{padding:112px 42px 20px}.theme-card .theme-decor{height:150px;aspect-ratio:auto}.theme-card .theme-arch{object-fit:cover;object-position:center top}.theme-card .theme-leaf{height:130px}}
+</style><style>.hero .hero-bells{position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(100%,520px);aspect-ratio:675/250;z-index:2;pointer-events:none}</style><style id="event-related-backdrops">
+/* Event artwork lives in its own flexible space, never behind the words. */
+.slide .gcard.theme-card{height:590px;min-height:590px}
+.theme-card .related-art{position:relative;flex:1;min-height:68px;width:calc(100% + 24px);margin:10px -12px 6px;overflow:hidden;isolation:isolate;pointer-events:none;display:flex;align-items:flex-end;justify-content:center}
+.theme-card .related-art img{display:block;width:100%;height:auto;max-height:100%;position:relative;object-fit:contain;object-position:center bottom;mix-blend-mode:multiply;mask-image:linear-gradient(transparent,#000 18%,#000 92%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 92%,transparent)}
+.theme-card .date-calendar{flex:none;margin:0}
+.theme-card .theme-leaf{opacity:.3;height:85px}
+.theme-card.three-functions .related-art{min-height:65px;margin:8px -12px}
+@media(min-width:600px){.theme-card .related-art{width:calc(100% + 64px);margin-left:-32px;margin-right:-32px}}
+</style><style id="equal-art-scaling">
+/* All seven paintings share one canvas, one width and one aspect ratio. No image stretching. */
+.slide .gcard.theme-card{height:680px;min-height:680px}
+.theme-card .related-art,.theme-card.three-functions .related-art{flex:none;min-height:0;height:auto;aspect-ratio:9/5;width:calc(100% + 24px);margin:auto -12px 8px}
+.theme-card .related-art img{width:100%;height:100%;max-height:none;position:absolute;inset:0;object-fit:contain;object-position:center;mask-image:linear-gradient(transparent,#000 12%,#000 90%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 90%,transparent)}
+@media(min-width:600px){.slide .gcard.theme-card{height:760px;min-height:760px}.theme-card .related-art,.theme-card.three-functions .related-art{width:calc(100% + 64px);margin-left:-32px;margin-right:-32px}}
+</style><style id="two-card-edge-fill">
+/* Remove the real inset at the image boundaries on the two flagged cards. */
+.theme-card.edge-fill .related-art{width:calc(100% + 36px);margin-left:-18px;margin-right:-18px}
+@media(min-width:600px){.theme-card.edge-fill .related-art{width:calc(100% + 84px);margin-left:-42px;margin-right:-42px}}
+</style><style>.theme-card.full-umbrella .related-art img{mask-image:linear-gradient(transparent,#000 3%,#000 93%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 3%,#000 93%,transparent)}</style><style id="date-readability-and-watercolor-flow">
+/* Large dates, a shared middle reading area, and softly rising botanical artwork. */
+.slide .gcard.theme-card{height:780px;min-height:780px}
+.theme-card .date-group{padding:100px 18px 20px;display:flex;flex-direction:column}
+.theme-card .event-copy{display:flex;flex-direction:column;align-items:center}
+.theme-card .sdate,.theme-card .sdate:first-of-type,.theme-card.multiple-functions .sdate{margin:0 0 38px!important;width:100%;height:145px;flex:none}
+.theme-card .weekday{font-size:12px;letter-spacing:.16em;margin-bottom:5px;color:#58462b}
+.theme-card .date-main{display:flex;flex-direction:column;align-items:center;line-height:1;color:#624c29}
+.theme-card .day-number{display:block;font-size:72px;line-height:1.02;font-weight:600;font-variant-numeric:lining-nums}
+.theme-card .month-name{display:block;font-size:28px;line-height:1.3;margin-top:3px;font-weight:500}
+.theme-card .fn{width:100%;flex:none}
+.theme-card .fn h3{font-size:29px!important;line-height:1.2!important;margin-bottom:8px;color:#87465d!important}
+.theme-card .fn .t{font-size:21px;line-height:1.3;color:#355d3c}
+.theme-card .fn .v{font-size:15px;line-height:1.4;color:#514239;margin-top:7px}
+.theme-card .fn+.fn{margin-top:14px;padding-top:14px}
+.theme-card.multiple-functions .sdate{margin-bottom:16px!important}
+.theme-card.multiple-functions .fn h3{font-size:24px!important;margin-bottom:4px}
+.theme-card.multiple-functions .fn .t{font-size:18px}
+.theme-card.multiple-functions .fn .v{font-size:14px;margin-top:3px}
+.theme-card.multiple-functions .fn+.fn{margin-top:12px;padding-top:12px}
+.theme-card.three-functions .fn h3{font-size:22px!important;line-height:1.15!important}
+.theme-card.three-functions .fn .t{font-size:17px}
+.theme-card.three-functions .fn .v{font-size:13px}
+.theme-card.three-functions .fn+.fn{margin-top:8px;padding-top:8px}
+.theme-card .related-art,.theme-card.three-functions .related-art,.theme-card.edge-fill .related-art{aspect-ratio:18/13;width:calc(100% + 36px);margin:auto -18px 8px;mix-blend-mode:multiply}
+.theme-card .related-art img,.theme-card.full-umbrella .related-art img{mask-image:none;-webkit-mask-image:none;object-fit:contain;mix-blend-mode:normal}
+.theme-card.three-functions .sdate{height:145px;margin-bottom:16px!important}
+.theme-card.three-functions .related-art{aspect-ratio:18/9}
+.theme-card .date-calendar{margin:0;min-height:44px}
+@media(min-width:600px){.slide .gcard.theme-card{height:900px;min-height:900px}.theme-card .date-group{padding:112px 42px 20px}.theme-card .sdate,.theme-card .sdate:first-of-type{height:155px}.theme-card .day-number{font-size:82px}.theme-card .month-name{font-size:30px}.theme-card .related-art,.theme-card.three-functions .related-art,.theme-card.edge-fill .related-art{width:calc(100% + 84px);margin-left:-42px;margin-right:-42px}}
+</style><style id="full-middle-and-natural-elephants">
+/* Use the middle with larger event lettering and full-width, natural-aspect paintings. */
+.theme-card .sdate,.theme-card .sdate:first-of-type{margin-bottom:30px!important}
+.theme-card .fn h3{font-size:32px!important;line-height:1.2!important}
+.theme-card .fn .t{font-size:23px}
+.theme-card .fn .v{font-size:16px}
+.theme-card .related-art,.theme-card.edge-fill .related-art{aspect-ratio:18/17}
+.theme-card .related-art img{object-fit:cover;object-position:center bottom}
+.theme-card.multiple-functions .sdate{margin-bottom:18px!important}
+.theme-card.multiple-functions .fn h3{font-size:26px!important}
+.theme-card.multiple-functions .fn .t{font-size:20px}
+.theme-card.multiple-functions .fn .v{font-size:14px}
+.theme-card.multiple-functions:not(.three-functions) .related-art{aspect-ratio:18/14}
+.slide .gcard.theme-card.three-functions{height:900px;min-height:900px}
+.theme-card.three-functions .sdate{height:145px;margin-bottom:18px!important}
+.theme-card.three-functions .fn h3{font-size:25px!important}
+.theme-card.three-functions .fn .t{font-size:19px}
+.theme-card.three-functions .fn .v{font-size:14px}
+.theme-card.three-functions .fn+.fn{margin-top:12px;padding-top:12px}
+.theme-card.three-functions .related-art{aspect-ratio:18/13}
+.theme-card.three-functions .related-art img{object-fit:contain}
+@media(min-width:600px){.slide .gcard.theme-card{height:980px;min-height:980px}.slide .gcard.theme-card.three-functions{height:1080px;min-height:1080px}.theme-card .related-art,.theme-card.edge-fill .related-art{aspect-ratio:18/17}.theme-card.multiple-functions:not(.three-functions) .related-art{aspect-ratio:18/14}.theme-card.three-functions .related-art{aspect-ratio:18/13}}
+</style><style id="fit-visible-art-not-boxes">
+.slide .gcard.theme-card{height:710px;min-height:710px}
+.slide .gcard.theme-card.multiple-functions:not(.three-functions){height:810px;min-height:810px}
+.theme-card .related-art,.theme-card.edge-fill .related-art,.theme-card.multiple-functions:not(.three-functions) .related-art{aspect-ratio:18/13}
+.theme-card .related-art img{object-fit:contain}
+@media(min-width:600px){.slide .gcard.theme-card{height:840px;min-height:840px}.slide .gcard.theme-card.multiple-functions:not(.three-functions){height:930px;min-height:930px}.slide .gcard.theme-card.three-functions{height:1080px;min-height:1080px}}
+</style><style id="equal-cards-and-compositor">
+.slide .gcard.theme-card,.slide .gcard.theme-card.multiple-functions:not(.three-functions),.slide .gcard.theme-card.three-functions{height:900px;min-height:900px}
+.theme-card:not(.multiple-functions) .sdate{margin-bottom:82px!important}
+.theme-card:not(.multiple-functions) .fn h3{font-size:36px!important}
+.theme-card:not(.multiple-functions) .fn .t{font-size:25px}
+.theme-card:not(.multiple-functions) .fn .v{font-size:17px}
+#slides .slide{contain:layout style}.bell{will-change:transform}
+.perf-outside,.perf-outside *,.perf-outside:after,.perf-outside:before{animation-play-state:paused!important}
+@media(min-width:600px){.slide .gcard.theme-card,.slide .gcard.theme-card.multiple-functions:not(.three-functions),.slide .gcard.theme-card.three-functions{height:1080px;min-height:1080px}.theme-card:not(.multiple-functions) .sdate{margin-bottom:110px!important}}
+</style><style id="compact-same-ratio">
+.slide .gcard.theme-card,.slide .gcard.theme-card.multiple-functions:not(.three-functions),.slide .gcard.theme-card.three-functions{height:680px;min-height:680px}
+.theme-card .date-group{padding:82px 18px 16px}
+.theme-card .sdate,.theme-card .sdate:first-of-type,.theme-card.multiple-functions .sdate,.theme-card.three-functions .sdate{height:119px;margin-bottom:22px!important}
+.theme-card .day-number{font-size:62px}.theme-card .month-name{font-size:25px}.theme-card .weekday{font-size:11px}
+.theme-card:not(.multiple-functions) .fn h3{font-size:32px!important}.theme-card:not(.multiple-functions) .fn .t{font-size:22px}.theme-card:not(.multiple-functions) .fn .v{font-size:15px}
+.theme-card .related-art,.theme-card.edge-fill .related-art,.theme-card.multiple-functions:not(.three-functions) .related-art,.theme-card.three-functions .related-art{aspect-ratio:12/7}
+.theme-card.multiple-functions .sdate{margin-bottom:12px!important}
+.theme-card.multiple-functions .fn h3{font-size:23px!important}.theme-card.multiple-functions .fn .t{font-size:17px}.theme-card.multiple-functions .fn .v{font-size:12.5px;line-height:1.3}
+.theme-card.multiple-functions .fn+.fn{margin-top:10px;padding-top:10px}
+.theme-card.three-functions .sdate{height:109px;margin-bottom:8px!important}
+.theme-card.three-functions .fn h3{font-size:21px!important;line-height:1.1!important;margin-bottom:3px}.theme-card.three-functions .fn .t{font-size:16px;line-height:1.2}.theme-card.three-functions .fn .v{font-size:12px;line-height:1.25;margin-top:3px}
+.theme-card.three-functions .fn+.fn{margin-top:7px;padding-top:7px}
+@media(min-width:600px){.slide .gcard.theme-card,.slide .gcard.theme-card.multiple-functions:not(.three-functions),.slide .gcard.theme-card.three-functions{height:760px;min-height:760px}.theme-card .date-group{padding:92px 42px 16px}.theme-card .sdate,.theme-card .sdate:first-of-type{height:119px}.theme-card.three-functions .sdate{height:109px}.theme-card .related-art,.theme-card.edge-fill .related-art,.theme-card.multiple-functions:not(.three-functions) .related-art,.theme-card.three-functions .related-art{aspect-ratio:12/7}}
+</style><style>.theme-card.three-functions .date-group{padding-top:65px}.theme-card.three-functions .sdate,.theme-card.three-functions .sdate:first-of-type{height:125px;margin-bottom:10px!important}@media(min-width:600px){.theme-card.three-functions .date-group{padding-top:80px}}</style><style>@media(min-width:600px){.theme-card.three-functions .related-art{aspect-ratio:2/1}}</style><style id="six-backdrops-marked-rise">.theme-card:not(.three-functions) .event-copy{position:relative;z-index:2}.theme-card:not(.three-functions) .related-art{position:absolute;top:49.5%;bottom:70px;left:0;right:0;width:100%;height:auto;aspect-ratio:auto!important;margin:0!important;container-type:inline-size;overflow:hidden;z-index:1}.theme-card:not(.three-functions) .related-art img{object-fit:fill;inset:auto;max-height:none}.theme-card:not(.three-functions) .related-art .rise-core{position:absolute;width:100%;height:auto;bottom:0;left:0}.theme-card:not(.three-functions) .related-art .rise-upper{position:absolute;width:100%;height:calc(100% - 50cqw + 1px);top:0;left:0}.theme-card:not(.three-functions) .date-calendar{position:relative;z-index:2;margin-top:auto}</style><style id="uniform-fn-type">
+/* One shared function text size across all celebration cards (user request Nov 10). */
+.theme-card .fn h3,.theme-card:not(.multiple-functions) .fn h3,.theme-card.multiple-functions .fn h3,.theme-card.three-functions .fn h3{font-size:24px!important;line-height:1.2!important;margin:0 0 4px!important}
+.theme-card .fn .t,.theme-card:not(.multiple-functions) .fn .t,.theme-card.multiple-functions .fn .t,.theme-card.three-functions .fn .t{font-size:18px;line-height:1.25}
+.theme-card .fn .v,.theme-card:not(.multiple-functions) .fn .v,.theme-card.multiple-functions .fn .v,.theme-card.three-functions .fn .v{font-size:13.5px;line-height:1.3;margin-top:3px}
+.theme-card .fn+.fn,.theme-card.multiple-functions .fn+.fn,.theme-card.three-functions .fn+.fn{margin-top:9px;padding-top:9px}
+.theme-card.three-functions .sdate,.theme-card.three-functions .sdate:first-of-type{height:114px;margin-bottom:4px!important}
+.theme-card.three-functions .date-group{padding:46px 18px 6px}
+.theme-card.three-functions .fn+.fn{margin-top:6px;padding-top:6px}
+.theme-card.three-functions .related-art{aspect-ratio:2/1;margin-bottom:4px}
+.theme-card.three-functions .date-calendar{min-height:40px}
+@media(min-width:600px){.theme-card.three-functions .date-group{padding:74px 42px 8px}.theme-card.three-functions .related-art{aspect-ratio:2/1}}
+.theme-card .fn .wnote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;line-height:1.4;color:#7a5c68;margin:9px 0 0;text-shadow:0 1px 8px rgba(255,253,246,.95),0 0 3px rgba(255,253,246,.9)}
+.theme-card .fn .wnote b{font-style:normal;font-weight:600;font-size:12.5px;letter-spacing:.04em;color:#925469}
+</style><style id="baraat-phera-umbrella-fix">
+/* Nov 10 re-composite: the old slices overlapped, so the umbrella tip sat alone in the top
+   strip ("spike above"). New slices split at y=110 of the 720x488 rise image: the top strip is
+   sky/trees only (no umbrella pixels) and the 720x378 scene holds the full umbrella. The scene
+   keeps its natural aspect at 52.5cqw; the sky strip stretches to fill like the other cards. */
+.theme-card.baraat-phera .related-art .rise-upper{height:calc(100% - 52.5cqw + 1px)}
+</style><style id="our-story-type">.story p{color:#33231d;font-weight:500}.story b{color:#925469;font-weight:600}</style><style>
+/* Nov 10 client round: one shared leading between functions on every celebration slide, including the 3-event card. */
+.theme-card .fn+.fn,.theme-card.multiple-functions .fn+.fn,.theme-card.three-functions .fn+.fn{margin-top:16px!important;padding-top:16px!important}
+/* Rebalance the 3-event card so the added leading fits the shared 680px height. */
+.theme-card.three-functions .date-group{padding-top:30px}
+.theme-card.three-functions .sdate,.theme-card.three-functions .sdate:first-of-type{height:104px;margin-bottom:14px!important}
+.theme-card.three-functions .related-art{margin-bottom:2px}
+/* Venue lines readable on small/low-contrast phones (dad's phone report) - now on every card, not just Wedding. */
+.theme-card .fn .v{color:#3d2e26;font-weight:600;font-size:14px;text-shadow:0 1px 6px rgba(255,252,244,.95),0 0 14px rgba(255,252,244,.92),0 0 3px rgba(255,252,244,.95)}
+</style><style id="mobile-opening-and-venue-readability">
+:root{color-scheme:only light}
+html{background:#fbf5ea;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html.awaiting-open,html.awaiting-open body{overflow:hidden;overscroll-behavior:none;scroll-behavior:auto}
+
+</style><style id="scroll-driven-celebrations">
+html,body{overflow-x:clip!important}
+html.awaiting-open,html.awaiting-open body{overflow:hidden!important}
+#celebs{padding-top:0!important;padding-bottom:28px!important;overflow:visible!important}
+.celebs-stage{position:relative;height:330svh}
+.celebs-sticky{position:sticky;top:0;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:12px 0 8px}
+.celebs-sticky .orn{margin-bottom:2px}
+.celebs-sticky .cbells{margin:0 0 4px}
+.celebs-sticky .cbells img{width:28px}
+.celebs-sticky h2{margin-top:2px!important;margin-bottom:2px!important;font-size:clamp(26px,5vw,32px)}
+.celebs-sticky .div{margin:6px auto 12px!important}
+#slides{overflow-x:hidden!important;scroll-snap-type:none!important;padding:4px 0 10px!important;gap:14px!important;margin:0 -22px!important;width:calc(100% + 44px)!important;touch-action:pan-y}
+#slides::before,#slides::after{content:"";flex:0 0 max(2px,calc(6% - 14px))}
+#slides .slide{flex:0 0 88%!important;scroll-snap-align:none!important}
+#slides .slide .gcard.theme-card{height:min(660px,calc(100svh - 175px))!important;min-height:470px!important;transition:transform .45s cubic-bezier(.22,1,.36,1),opacity .45s ease}
+#slides .slide .gcard.theme-card .date-group{padding:clamp(58px,9svh,88px) 18px 16px!important}
+#slides .slide .gcard.theme-card .sdate{height:auto!important;margin-bottom:clamp(10px,2svh,20px)!important}
+#slides .slide .gcard.theme-card .day-number{font-size:clamp(46px,7svh,62px)!important}
+#slides .slide .gcard.theme-card .month-name{font-size:clamp(20px,3svh,25px)!important}
+#slides .slide .gcard.theme-card .related-art{position:relative!important;top:auto!important;bottom:auto!important;flex:1 1 auto!important;min-height:90px!important;width:100%!important;margin:8px 0!important;display:flex!important;align-items:center!important;justify-content:center!important;aspect-ratio:auto!important}
+#slides .slide .gcard.theme-card .related-art img{max-height:min(160px,22svh)!important;width:auto!important;max-width:85%!important;height:auto!important;object-fit:contain!important}
+#slides .slide .gcard.theme-card .btns{position:relative;z-index:2;margin:auto 0 0!important}
+.sdots{margin:8px 0 4px!important}
+.sdots i{cursor:pointer}
+.shint{margin:0 0 4px!important}
+</style></head><body>
+<div id="intro"><div class="art"><img alt="" class="bg" src="img/entrance_nobells.jpg"/><img alt="" class="bell" src="img/bell0.png" style="left:74.370%;top:5.833%;width:9.333%;animation-duration:2.9s;animation-delay:-0.2s"/><img alt="" class="bell" src="img/bell1.png" style="left:17.778%;top:6.000%;width:9.481%;animation-duration:3.4s;animation-delay:-1.1s"/><img alt="" class="bell" src="img/bell2.png" style="left:82.074%;top:10.417%;width:9.333%;animation-duration:3.1s;animation-delay:-0.7s"/><img alt="" class="bell" src="img/bell3.png" style="left:9.185%;top:10.833%;width:9.333%;animation-duration:3.7s;animation-delay:-1.9s"/><img alt="" class="bell" src="img/bell4.png" style="left:90.074%;top:14.750%;width:9.333%;animation-duration:3.3s;animation-delay:-0.4s"/><img alt="" class="bell" src="img/bell5.png" style="left:1.185%;top:14.833%;width:9.481%;animation-duration:3.0s;animation-delay:-1.4s"/></div><div class="in">
+      <div class="sub">With the Blessings of Gurumaa<br><span style="font-size:0.85em;letter-spacing:2px;text-transform:uppercase;color:#C6A878">The Hasija &amp; Sharma Families</span></div>
+      <div class="names"><span class="client-name-font">Minnie</span><span class="iamp">&amp;</span><span class="client-name-font">Piyush</span></div>
+      <div class="cute">A Celebration Served With Love<br><span style="font-size:0.9em;color:#C6A878">18 – 20 December • Samskara Resort, Jaipur</span></div>
+      <div class="tap">Tap to open</div>
+    </div></div></div>
+<div class="hero"><img alt="" class="toparch" src="img/deco_top.png"/><div aria-hidden="true" class="hero-bells"><img alt="" class="bell" src="img/bell0.png" style="left:74.37%;top:28%;width:9.333%;animation-delay:-0.0s"/><img alt="" class="bell" src="img/bell1.png" style="left:17.778%;top:28.8%;width:9.481%;animation-delay:-0.4s"/><img alt="" class="bell" src="img/bell2.png" style="left:82.074%;top:50%;width:9.333%;animation-delay:-0.8s"/><img alt="" class="bell" src="img/bell3.png" style="left:9.185%;top:52%;width:9.333%;animation-delay:-1.2000000000000002s"/><img alt="" class="bell" src="img/bell4.png" style="left:90.074%;top:70.8%;width:9.333%;animation-delay:-1.6s"/><img alt="" class="bell" src="img/bell5.png" style="left:1.185%;top:71.2%;width:9.481%;animation-delay:-2.0s"/></div><div class="sub">An Orchard of Celebrations</div>
+<div class="script client-name-font">Minnie</div><div class="script amp">&amp;</div><div class="script client-name-font">Piyush</div>
+<div class="sub" style="display:none"></div><img alt="Minnie &amp; Piyush Monogram" class="logo" src="img/monogram_gold.png"/><div class="fadeb"></div></div>
+<section class="fade" id="wday"><div class="orn"><i></i><b>◆</b></div><h2 style="margin-top:14px">The Wedding Day</h2><div class="div"></div>
+<div class="wcard"><b>18 – 20 December</b><span>Samskara Resort, Jaipur</span></div>
+<div class="btns" style="justify-content:center;margin-top:16px;gap:8px">
+  <a class="btn alt" href="#celebs">See the Celebrations ↓</a>
+  <a class="btn" download="Minnie-Piyush-Wedding.ics" href="calendar/minnie_piyush_wedding.ics">Add to Calendar</a>
+</div></section>
+<section class="fade" style="position:relative;overflow:hidden"><img alt="" class="sleaf l" src="img/leaf_left.png"/><img alt="" class="sleaf r" src="img/leaf_right.png"/><div class="orn"><i></i><b>◆</b><i></i></div><h2 style="margin-top:14px">With the Blessings Of</h2><div class="div"></div><div aria-hidden="true" class="rlotus"><div class="rl"><canvas height="560" id="lc" width="560"></canvas></div></div>
+<div class="fam">
+<div class="card"><h3>The Bride's Family</h3><div class="n">Minnie Hasija</div><div>Daughter of Mr. Anil Hasija &amp; Late Mrs. Seema Hasija</div><small>The Hasija Family</small></div>
+<div aria-hidden="true" class="knot"><svg height="60" viewbox="0 0 200 70" width="170"><path class="kt" d="M100 0C100 14 70 16 70 30C70 44 100 42 100 36C100 30 130 30 130 44C130 56 100 54 100 70"></path><path class="kl" d="M100 22C86 22 84 38 100 38C116 38 114 22 100 22Z"></path></svg></div>
+<div class="card"><h3>The Groom's Family</h3><div class="n">Piyush Sharma</div><div>Son of Mr. Sunil Sharma &amp; Mrs. Jyoti Sharma</div><small>The Sharma Family</small></div>
+</div></section>
+<section class="fade"><h2>Counting Down</h2><div class="div"></div><div id="cd"></div></section>
+<section id="celebs"><div class="celebs-stage" id="celebs-stage"><div class="celebs-sticky"><div class="orn"><i></i><b>◆</b><i></i></div><div aria-hidden="true" class="cbells"><img alt="" src="img/bell3.png"/><img alt="" src="img/bell2.png"/><img alt="" src="img/bell4.png"/></div><h2 class="fade" style="margin-top:4px">The Celebrations</h2><div class="div"></div>
+<div class="slides" id="slides">
+<!-- SLIDE 1: MEHENDI -->
+<div class="slide"><div class="gcard theme-card"><div aria-hidden="true" class="theme-decor"><img alt="" class="theme-arch" src="img/card-top.png"/><img alt="" class="bell" src="img/bell0.png" style="left:74.37%;top:28%;width:9.333%;animation-delay:-0.0s"/><img alt="" class="bell" src="img/bell1.png" style="left:17.778%;top:28.8%;width:9.481%;animation-delay:-0.4s"/><img alt="" class="bell" src="img/bell2.png" style="left:82.074%;top:50%;width:9.333%;animation-delay:-0.8s"/><img alt="" class="bell" src="img/bell3.png" style="left:9.185%;top:52%;width:9.333%;animation-delay:-1.2s"/><img alt="" class="bell" src="img/bell4.png" style="left:90.074%;top:70.8%;width:9.333%;animation-delay:-1.6s"/><img alt="" class="bell" src="img/bell5.png" style="left:1.185%;top:71.2%;width:9.481%;animation-delay:-2.0s"/></div>
+<div class="date-group"><div class="event-copy"><div class="sdate"><span class="weekday">18 December</span><span class="date-main"><span class="day-number">18</span><span class="month-name">December</span></span></div><div class="fn"><h3>Mehendi</h3><p class="t">4:00 PM Onwards</p><p class="v">Botanical Pastel Celebration · Samskara Resort, Jaipur</p></div></div>
+<div aria-hidden="true" class="related-art"><img alt="Mehendi artwork" decoding="async" src="img/mehendi_art.png" style="max-height:160px;width:auto;position:relative;object-fit:contain;margin:auto 0;"/></div>
+<div class="btns" style="margin:auto 0 0;gap:6px">
+  <a class="btn alt date-calendar" download="Minnie-Piyush-Mehendi.ics" href="calendar/mehendi.ics">Add to Calendar</a>
+  <a class="btn date-calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Minnie+%26+Piyush+-+Mehendi&dates=20261218T103000Z/20261218T163000Z&details=Botanical+Pastel+Celebration.+A+beautiful+beginning+filled+with+colours%2C+laughter+and+traditions.&location=Samskara+Resort%2C+Jaipur" target="_blank" rel="noopener">Google Cal</a>
+</div></div>
+<img alt="" aria-hidden="true" class="theme-leaf left" src="img/leaf_left.png"/><img alt="" aria-hidden="true" class="theme-leaf right" src="img/leaf_right.png"/></div></div>
+
+<!-- SLIDE 2: HALDI -->
+<div class="slide"><div class="gcard theme-card"><div aria-hidden="true" class="theme-decor"><img alt="" class="theme-arch" src="img/card-top.png"/><img alt="" class="bell" src="img/bell0.png" style="left:74.37%;top:28%;width:9.333%;animation-delay:-0.0s"/><img alt="" class="bell" src="img/bell1.png" style="left:17.778%;top:28.8%;width:9.481%;animation-delay:-0.4s"/><img alt="" class="bell" src="img/bell2.png" style="left:82.074%;top:50%;width:9.333%;animation-delay:-0.8s"/><img alt="" class="bell" src="img/bell3.png" style="left:9.185%;top:52%;width:9.333%;animation-delay:-1.2s"/><img alt="" class="bell" src="img/bell4.png" style="left:90.074%;top:70.8%;width:9.333%;animation-delay:-1.6s"/><img alt="" class="bell" src="img/bell5.png" style="left:1.185%;top:71.2%;width:9.481%;animation-delay:-2.0s"/></div>
+<div class="date-group"><div class="event-copy"><div class="sdate"><span class="weekday">19 December</span><span class="date-main"><span class="day-number">19</span><span class="month-name">December</span></span></div><div class="fn"><h3>Haldi</h3><p class="t">11:00 AM Onwards</p><p class="v">A Morning of Sunshine · Samskara Resort, Jaipur</p></div></div>
+<div aria-hidden="true" class="related-art"><img alt="Haldi artwork" decoding="async" src="img/haldi_art.png" style="max-height:160px;width:auto;position:relative;object-fit:contain;margin:auto 0;"/></div>
+<div class="btns" style="margin:auto 0 0;gap:6px">
+  <a class="btn alt date-calendar" download="Minnie-Piyush-Haldi.ics" href="calendar/haldi.ics">Add to Calendar</a>
+  <a class="btn date-calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Minnie+%26+Piyush+-+Haldi&dates=20261219T053000Z/20261219T093000Z&details=A+Morning+of+Sunshine.+Blessings+and+beautiful+beginnings.&location=Samskara+Resort%2C+Jaipur" target="_blank" rel="noopener">Google Cal</a>
+</div></div>
+<img alt="" aria-hidden="true" class="theme-leaf left" src="img/leaf_left.png"/><img alt="" aria-hidden="true" class="theme-leaf right" src="img/leaf_right.png"/></div></div>
+
+<!-- SLIDE 3: COCKTAIL -->
+<div class="slide"><div class="gcard theme-card edge-fill"><div aria-hidden="true" class="theme-decor"><img alt="" class="theme-arch" src="img/card-top.png"/><img alt="" class="bell" src="img/bell0.png" style="left:74.37%;top:28%;width:9.333%;animation-delay:-0.0s"/><img alt="" class="bell" src="img/bell1.png" style="left:17.778%;top:28.8%;width:9.481%;animation-delay:-0.4s"/><img alt="" class="bell" src="img/bell2.png" style="left:82.074%;top:50%;width:9.333%;animation-delay:-0.8s"/><img alt="" class="bell" src="img/bell3.png" style="left:9.185%;top:52%;width:9.333%;animation-delay:-1.2s"/><img alt="" class="bell" src="img/bell4.png" style="left:90.074%;top:70.8%;width:9.333%;animation-delay:-1.6s"/><img alt="" class="bell" src="img/bell5.png" style="left:1.185%;top:71.2%;width:9.481%;animation-delay:-2.0s"/></div>
+<div class="date-group"><div class="event-copy"><div class="sdate"><span class="weekday">19 December</span><span class="date-main"><span class="day-number">19</span><span class="month-name">December</span></span></div><div class="fn"><h3>Cocktail</h3><p class="t">7:00 PM Onwards</p><p class="v">An Evening to Remember · Samskara Resort, Jaipur</p></div></div>
+<div aria-hidden="true" class="related-art"><img alt="Cocktail artwork" decoding="async" src="img/cocktail_art.png" style="max-height:160px;width:auto;position:relative;object-fit:contain;margin:auto 0;"/></div>
+<div class="btns" style="margin:auto 0 0;gap:6px">
+  <a class="btn alt date-calendar" download="Minnie-Piyush-Cocktail.ics" href="calendar/cocktail.ics">Add to Calendar</a>
+  <a class="btn date-calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Minnie+%26+Piyush+-+Cocktail&dates=20261219T133000Z/20261219T182900Z&details=An+Evening+to+Remember.+An+evening+of+music%2C+laughter+and+unforgettable+memories.&location=Samskara+Resort%2C+Jaipur" target="_blank" rel="noopener">Google Cal</a>
+</div></div>
+<img alt="" aria-hidden="true" class="theme-leaf left" src="img/leaf_left.png"/><img alt="" aria-hidden="true" class="theme-leaf right" src="img/leaf_right.png"/></div></div>
+
+<!-- SLIDE 4: THE WEDDING -->
+<div class="slide"><div class="gcard theme-card edge-fill wedding-card"><div aria-hidden="true" class="theme-decor"><img alt="" class="theme-arch" src="img/card-top.png"/><img alt="" class="bell" src="img/bell0.png" style="left:74.37%;top:28%;width:9.333%;animation-delay:-0.0s"/><img alt="" class="bell" src="img/bell1.png" style="left:17.778%;top:28.8%;width:9.481%;animation-delay:-0.4s"/><img alt="" class="bell" src="img/bell2.png" style="left:82.074%;top:50%;width:9.333%;animation-delay:-0.8s"/><img alt="" class="bell" src="img/bell3.png" style="left:9.185%;top:52%;width:9.333%;animation-delay:-1.2s"/><img alt="" class="bell" src="img/bell4.png" style="left:90.074%;top:70.8%;width:9.333%;animation-delay:-1.6s"/><img alt="" class="bell" src="img/bell5.png" style="left:1.185%;top:71.2%;width:9.481%;animation-delay:-2.0s"/></div>
+<div class="date-group"><div class="event-copy"><div class="sdate"><span class="weekday">20 December</span><span class="date-main"><span class="day-number">20</span><span class="month-name">December</span></span></div><div class="fn"><h3>The Wedding</h3><p class="t">Baraat Arrival: 7:00 PM · Pheras: 10:30 PM</p><p class="v">The Beginning of Forever · Samskara Resort, Jaipur</p></div></div>
+<div aria-hidden="true" class="related-art"><img alt="Wedding Mandap artwork" decoding="async" src="img/wedding_art.png" style="max-height:160px;width:auto;position:relative;object-fit:contain;margin:auto 0;"/></div>
+<div class="btns" style="margin:auto 0 0;gap:6px">
+  <a class="btn alt date-calendar" download="Minnie-Piyush-Wedding.ics" href="calendar/wedding.ics">Add to Calendar</a>
+  <a class="btn date-calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Minnie+%26+Piyush+-+The+Wedding&dates=20261220T133000Z/20261220T203000Z&details=The+Beginning+of+Forever.+Baraat+Arrival%3A+7%3A00+PM%2C+Pheras%3A+10%3A30+PM.&location=Samskara+Resort%2C+Jaipur" target="_blank" rel="noopener">Google Cal</a>
+</div></div>
+<img alt="" aria-hidden="true" class="theme-leaf left" src="img/leaf_left.png"/><img alt="" aria-hidden="true" class="theme-leaf right" src="img/leaf_right.png"/></div></div>
+</div><div class="sdots" id="sdots"></div><div class="shint">Scroll or swipe to see each celebration</div></div></div><div class="venue reveal-up"><div class="vk">Wedding Venue</div><h3>Samskara Resort, Jaipur</h3><p>Set amid seven acres of living amla orchards<br/>An Orchard of Celebrations · 18 – 20 December</p><div class="btns"><a class="btn" href="https://maps.google.com/?q=Samskara+Resort+Jaipur" rel="noopener" target="_blank">Open in Maps</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=Samskara+Resort+Jaipur" rel="noopener" target="_blank">Get Directions</a></div></div></section>
+<section class="fade" style="position:relative;overflow:hidden"><div class="orn"><i></i><b>◆</b><i></i></div><h2 style="margin-top:14px">Our Story</h2><div class="div"></div>
+<div class="gal"><img alt="Minnie and Piyush" src="img/photo1.jpg"/><img alt="Minnie and Piyush" src="img/photo3.jpg"/><img alt="Minnie and Piyush" class="wide" src="img/photo2.jpg"/></div><div class="story" style="margin-top:20px"><p>Two souls that walked apart beneath the selfsame stars, and met at last to find they’d always sung one song. <b>#MinnieWedsPiyush</b></p></div></section>
+<section class="fade"><button class="btn" id="share">Share Invitation on WhatsApp</button></section>
+<section class="fade closing"><img alt="M &amp; P monogram" class="clogo" src="img/monogram_gold.png"/><div class="cmsg">We can’t wait to celebrate with you</div><div class="nogift">A table full of memories. A lifetime full of love.<br/>Your presence is the most beautiful gift we could ask for.</div><div class="regards">With love,<b>The Hasija &amp; Sharma Families</b></div><img alt="" class="cband" src="img/deco_bottom.jpg"/></section>
+<button aria-label="Music on or off" id="mbtn" style="display:none"><svg height="20" viewbox="0 0 24 24" width="20"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#5c7a5f"></path><path class="mw" d="M16 8.5c1.6 1.4 1.6 5.6 0 7M18.5 6c3 2.8 3 9.2 0 12" fill="none" stroke="#5c7a5f" stroke-linecap="round" stroke-width="1.6"></path><path class="mx" d="M16 9l5 6M21 9l-5 6" stroke="#5c7a5f" stroke-linecap="round" stroke-width="1.8" style="display:none"></path></svg></button><footer><a href="https://instagram.com/wedding.invites.in" rel="noopener" style="color:inherit;text-decoration:none" target="_blank">Minnie &amp; Piyush • Samskara Resort, Jaipur</a></footer>
+<script>
+const $=s=>document.querySelector(s);
+function petals(n){for(let i=0;i<n;i++){const p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.animationDelay=Math.random()*2+'s';const cs=['#f6c3d6','#b9cdb4','#e4c987'];const cc=cs[Math.floor(Math.random()*3)];p.style.background=cc;p.style.color=cc;p.style.transform='scale('+(0.6+Math.random())+')';document.body.appendChild(p);setTimeout(()=>p.remove(),7000)}}
+const song=new Audio('img/vaaroon.mp3?v=trim48');song.loop=true;song.preload='auto';song.volume=.85;let songOk=false,musicWanted=false;
+const musicButton=$('#mbtn');
+function musicState(){const active=musicWanted&&!song.paused;musicButton.classList.toggle('off',!active);musicButton.setAttribute('aria-label',active?'Pause music':'Play music');musicButton.setAttribute('aria-pressed',String(active));musicButton.title=active?'Pause music':'Play music'}
+function startMusic(){musicWanted=true;musicButton.style.display='flex';if(song.error)song.load();const attempt=song.play();musicState();if(attempt&&attempt.catch)attempt.catch(()=>musicState())}
+song.addEventListener('canplay',()=>{songOk=true;musicState()});song.addEventListener('error',()=>{songOk=false;musicState()});song.addEventListener('playing',musicState);song.addEventListener('pause',musicState);
+function openingTop(){window.scrollTo({top:0,left:0,behavior:'instant'})}
+addEventListener('pageshow',()=>{if(!document.body.classList.contains('open'))openingTop()});
+openingTop();
+$('#intro').onclick=()=>{if(document.body.classList.contains('open'))return;startMusic();if(document.activeElement&&document.activeElement!==document.body)document.activeElement.blur();document.documentElement.classList.remove('awaiting-open');openingTop();$('#intro').classList.add('gone');petals(26);document.body.classList.add('open');requestAnimationFrame(openingTop);ambient()};
+let amb;function ambient(){amb=setInterval(()=>petals(2),2600)}
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.fade,.reveal-up').forEach(e=>io.observe(e));
+let target=new Date(2026, 11, 18, 16, 0, 0);
+function tick(){let d=Math.max(0,target-new Date());const v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];
+$('#cd').innerHTML=['Days','Hours','Mins','Secs'].map((l,i)=>`<div><b>${v[i]}</b><span>${l}</span></div>`).join('')}
+
+$('#share').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent("You're invited to Minnie & Piyush's wedding celebrations! "+location.href));
+tick();setInterval(tick,1000);
+
+/* Lotus decorative canvas disabled to optimize load */
+(function(){let c=null;function f(){if(c&&c.isConnected)return c;c=document.querySelector('.card.ev[data-diya]');if(c)c.classList.add('diya');return c}
+function u(){const e=f();if(!e)return;const r=e.getBoundingClientRect(),m=r.top+r.height/2;e.classList.toggle('lit',m>innerHeight*.15&&m<innerHeight*.85)}
+let k=0;addEventListener('scroll',()=>{if(!k){k=1;requestAnimationFrame(()=>{k=0;u()})}},{passive:true});addEventListener('resize',u)})();(function(){musicButton.onclick=()=>{if(musicWanted&&!song.paused){musicWanted=false;song.pause();musicState()}else startMusic()};document.addEventListener('visibilitychange',()=>{if(document.hidden)song.pause();else if(musicWanted&&document.body.classList.contains('open'))startMusic()})})();
+(function(){
+  const s=document.getElementById('slides'),d=document.getElementById('sdots'),stage=document.getElementById('celebs-stage');
+  if(!s||!stage)return;
+  const slides=[...s.children],n=slides.length,edge=0.05;
+  d.innerHTML='';
+  let active=-1,curLeft=0,targetLeft=0,rafId=0;
+  function setDots(k){
+    if(k===active)return;
+    active=k;
+    [...d.children].forEach((x,i)=>x.classList.toggle('on',i===k));
+  }
+  function goToSlide(i){
+    const idx=Math.max(0,Math.min(n-1,i));
+    const stageTop=stage.getBoundingClientRect().top+window.scrollY;
+    const travel=Math.max(1,stage.offsetHeight-window.innerHeight);
+    const p=n>1?idx/(n-1):0;
+    const raw=edge+p*(1-2*edge);
+    window.scrollTo({top:stageTop+raw*travel,behavior:'smooth'});
+  }
+  for(let i=0;i<n;i++){
+    const dot=document.createElement('i');
+    dot.setAttribute('role','button');
+    dot.setAttribute('aria-label','Go to celebration '+(i+1));
+    dot.onclick=()=>goToSlide(i);
+    d.appendChild(dot);
+    slides[i].addEventListener('click',e=>{
+      if(e.target.closest('a,button'))return;
+      if(i!==active)goToSlide(i);
+    });
+  }
+  function slideCenter(i){
+    const el=slides[i];
+    return Math.max(0,el.offsetLeft-(s.clientWidth-el.offsetWidth)/2);
+  }
+  function calcTarget(){
+    const rect=stage.getBoundingClientRect();
+    const travel=Math.max(1,stage.offsetHeight-window.innerHeight);
+    const raw=Math.max(0,Math.min(1,-rect.top/travel));
+    const p=Math.max(0,Math.min(1,(raw-edge)/(1-2*edge)));
+    const startLeft=slideCenter(0);
+    const endLeft=slideCenter(n-1);
+    targetLeft=startLeft+p*(endLeft-startLeft);
+    setDots(Math.max(0,Math.min(n-1,Math.round(p*(n-1)))));
+  }
+  function step(){
+    const diff=targetLeft-curLeft;
+    if(Math.abs(diff)<0.5){
+      curLeft=targetLeft;
+      s.scrollLeft=curLeft;
+      rafId=0;
+      return;
+    }
+    curLeft+=diff*0.18;
+    s.scrollLeft=curLeft;
+    rafId=requestAnimationFrame(step);
+  }
+  function onScroll(){
+    calcTarget();
+    if(!rafId)rafId=requestAnimationFrame(step);
+  }
+  function measure(){
+    s.style.height=(slides[0].offsetHeight+16)+'px';
+    calcTarget();
+    curLeft=targetLeft;
+    s.scrollLeft=curLeft;
+  }
+  let tx=0,ty=0;
+  s.addEventListener('touchstart',e=>{if(e.touches.length===1){tx=e.touches[0].clientX;ty=e.touches[0].clientY}},{passive:true});
+  s.addEventListener('touchend',e=>{
+    if(!e.changedTouches.length)return;
+    const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
+    if(Math.abs(dx)>36&&Math.abs(dx)>Math.abs(dy)*1.2){
+      goToSlide(active+(dx<0?1:-1));
+    }
+  },{passive:true});
+  addEventListener('scroll',onScroll,{passive:true});
+  addEventListener('resize',measure);
+  new ResizeObserver(measure).observe(s);
+  document.fonts.ready.then(measure);
+  measure();
+})();
+(function(){const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle('perf-outside',!e.isIntersecting)),{rootMargin:'150px'});document.querySelectorAll('.hero,.gcard,#intro,section,.closing').forEach(e=>observer.observe(e))})();</script></body></html>
