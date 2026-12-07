@@ -1,4 +1,4 @@
-﻿BEGIN:VCALENDAR
+BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Minnie & Piyush Wedding//EN
 CALSCALE:GREGORIAN
@@ -7,8 +7,8 @@ BEGIN:VEVENT
 SUMMARY:Minnie & Piyush - Mehendi (The First Course)
 DESCRIPTION:Hosted by The Hasija Family. Botanical Pastel Celebration. A beautiful beginning filled with colours, laughter and traditions.
 LOCATION:Samskara Resort, Jaipur
-DTSTART:20261218T160000
-DTEND:20261218T220000
+DTSTART:20270218T160000
+DTEND:20270218T220000
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
