@@ -639,14 +639,15 @@
     .scroll-rel {
       font-family: 'Cormorant Garamond', serif;
       font-style: italic;
-      font-size: 19px;
-      color: var(--ink-soft);
+      font-weight: 700;
+      font-size: clamp(20px, 2.8vw, 24px);
+      color: var(--ink);
       margin-bottom: 4px;
     }
 
     .scroll-parents {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(20px, 3vw, 24px);
+      font-size: clamp(14px, 2.1vw, 18px);
       font-weight: 600;
       color: var(--ink);
       line-height: 1.5;
@@ -1805,11 +1806,13 @@
         <div class="parchment-inner">
           <div class="scroll-eyebrow">The Hasija Family &bull; The Bride</div>
           <h2 class="scroll-name">Minnie Hasija</h2>
-          <div class="scroll-rel">Daughter of</div>
+          <div class="scroll-rel">Granddaughter of</div>
           <div class="scroll-parents">
-            Mr. Anil Hasija<br/>
-            <span style="font-style:italic;font-weight:400;color:#8e6828">&amp;</span><br/>
-            Late Mrs. Seema Hasija
+            Late Shri Kishan Chand Hasija <span style="font-style:italic;font-weight:400;color:#8e6828">&amp;</span> Smt. Kanti Hasija
+          </div>
+          <div class="scroll-rel" style="margin-top:14px">Daughter of</div>
+          <div class="scroll-parents">
+            Mr. Anil Hasija <span style="font-style:italic;font-weight:400;color:#8e6828">&amp;</span> Late Smt. Seema Hasija
           </div>
           <img class="scroll-lotus" src="img/lotus_ornament.png" alt=""/>
         </div>
@@ -1826,11 +1829,13 @@
         <div class="parchment-inner">
           <div class="scroll-eyebrow">The Groom</div>
           <h2 class="scroll-name">Piyush Sharma</h2>
-          <div class="scroll-rel">Son of</div>
+          <div class="scroll-rel">Grandson of</div>
           <div class="scroll-parents">
-            Mr. Sunil Sharma<br/>
-            <span style="font-style:italic;font-weight:400;color:#8e6828">&amp;</span><br/>
-            Mrs. Jyoti Sharma
+            Late Shri Ghanisham Sharma <span style="font-style:italic;font-weight:400;color:#8e6828">&amp;</span> Late Smt. Uma Devi
+          </div>
+          <div class="scroll-rel" style="margin-top:14px">Son of</div>
+          <div class="scroll-parents">
+            Mr. Sunil Sharma <span style="font-style:italic;font-weight:400;color:#8e6828">&amp;</span> Mrs. Jyoti Sharma
           </div>
           <img class="scroll-lotus" src="img/lotus_ornament.png" alt=""/>
         </div>
@@ -1856,7 +1861,7 @@
       <div class="gallery-wire-bar">
         <div class="gallery-wire-line" aria-hidden="true"></div>
         <div class="gallery-track" id="gallery-track">
-          <!-- Frame 1: Couple Photo 1 -->
+          <!-- Frame 1: Couple Sketched Portrait -->
           <div class="hung-item">
             <svg class="v-wire" viewBox="0 0 150 70" fill="none" aria-hidden="true">
               <circle cx="75" cy="4" r="3.5" fill="#b68a39"/>
@@ -1865,7 +1870,7 @@
             </svg>
             <div class="sage-frame">
               <div class="sage-frame-inner">
-                <img src="img/photo1.jpg?v=clear2" alt="Minnie and Piyush" style="object-position:center 46%"/>
+                <img src="img/couple_sketch.jpg" alt="Minnie and Piyush — Sketched Portrait" style="object-fit:contain;background:#faf6ed"/>
                 <div class="frame-cap">Two hearts under one open sky</div>
               </div>
             </div>
@@ -1887,48 +1892,18 @@
             </div>
           </div>
 
-          <!-- Frame 3: Couple Photo 2 (Golden Hour Portrait) -->
+          <!-- Frame 3: Hasija Family Invitation Quote Card -->
           <div class="hung-item">
             <svg class="v-wire" viewBox="0 0 150 70" fill="none" aria-hidden="true">
               <circle cx="75" cy="4" r="3.5" fill="#b68a39"/>
               <line x1="75" y1="4" x2="18" y2="70" stroke="#b68a39" stroke-width="1.3"/>
               <line x1="75" y1="4" x2="132" y2="70" stroke="#b68a39" stroke-width="1.3"/>
-            </svg>
-            <div class="sage-frame">
-              <div class="sage-frame-inner">
-                <img src="img/photo2.jpg?v=clear2" alt="Minnie and Piyush" style="object-position:center 22%"/>
-                <div class="frame-cap">A celebration served with love</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Frame 4: Hasija Family Invitation Quote Card -->
-          <div class="hung-item">
-            <svg class="v-wire" viewBox="0 0 150 96" fill="none" aria-hidden="true">
-              <circle cx="75" cy="4" r="3.5" fill="#b68a39"/>
-              <line x1="75" y1="4" x2="18" y2="96" stroke="#b68a39" stroke-width="1.3"/>
-              <line x1="75" y1="4" x2="132" y2="96" stroke="#b68a39" stroke-width="1.3"/>
             </svg>
             <div class="sage-frame">
               <div class="quote-card-inner">
                 <div class="qmark">&ldquo;</div>
                 <p>With the blessings of Gurumaa, The Hasija Family welcomes you to three unforgettable days of love, laughter &amp; traditions in Jaipur.</p>
                 <div class="qtag">The Hasija Family</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Frame 5: Couple Photo 3 (Evening Portrait) -->
-          <div class="hung-item">
-            <svg class="v-wire" viewBox="0 0 150 70" fill="none" aria-hidden="true">
-              <circle cx="75" cy="4" r="3.5" fill="#b68a39"/>
-              <line x1="75" y1="4" x2="18" y2="70" stroke="#b68a39" stroke-width="1.3"/>
-              <line x1="75" y1="4" x2="132" y2="70" stroke="#b68a39" stroke-width="1.3"/>
-            </svg>
-            <div class="sage-frame">
-              <div class="sage-frame-inner">
-                <img src="img/photo3.jpg?v=clear2" alt="Minnie and Piyush" style="object-position:center 20%"/>
-                <div class="frame-cap">Forever begins at Samskara Resort</div>
               </div>
             </div>
           </div>
@@ -2102,7 +2077,7 @@
           <div class="scroll-eyebrow">With Best Compliments From</div>
           <h2 class="scroll-name" style="color:var(--gold-dark)">The Hasija Family</h2>
           <div class="scroll-parents" style="margin-top:6px">
-            Mr. Anil Hasija &amp; Late Mrs. Seema Hasija
+            Mr. Anil Hasija &amp; Late Smt. Seema Hasija
           </div>
           <div class="scroll-rel" style="margin-top:8px">
             With the Blessings of Gurumaa
