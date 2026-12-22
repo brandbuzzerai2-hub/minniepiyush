@@ -1861,7 +1861,7 @@
       <div class="gallery-wire-bar">
         <div class="gallery-wire-line" aria-hidden="true"></div>
         <div class="gallery-track" id="gallery-track">
-          <!-- Frame 1: Couple Sketched Portrait -->
+          <!-- Frame 1: Editorial Story Quote Card -->
           <div class="hung-item">
             <svg class="v-wire" viewBox="0 0 150 70" fill="none" aria-hidden="true">
               <circle cx="75" cy="4" r="3.5" fill="#b68a39"/>
@@ -1869,14 +1869,15 @@
               <line x1="75" y1="4" x2="132" y2="70" stroke="#b68a39" stroke-width="1.3"/>
             </svg>
             <div class="sage-frame">
-              <div class="sage-frame-inner">
-                <img src="img/couple_sketch.jpg" alt="Minnie and Piyush — Sketched Portrait" style="object-fit:contain;background:#faf6ed"/>
-                <div class="frame-cap">Two hearts under one open sky</div>
+              <div class="quote-card-inner">
+                <div class="qmark">&ldquo;</div>
+                <p>Two souls that walked apart beneath the selfsame stars, and met at last to find they&rsquo;d always sung one song.</p>
+                <div class="qtag">#MinnieWedsPiyush</div>
               </div>
             </div>
           </div>
 
-          <!-- Frame 2: Editorial Story Quote Card -->
+          <!-- Frame 2: Couple Original Portrait -->
           <div class="hung-item">
             <svg class="v-wire" viewBox="0 0 150 96" fill="none" aria-hidden="true">
               <circle cx="75" cy="4" r="3.5" fill="#b68a39"/>
@@ -1884,10 +1885,9 @@
               <line x1="75" y1="4" x2="132" y2="96" stroke="#b68a39" stroke-width="1.3"/>
             </svg>
             <div class="sage-frame">
-              <div class="quote-card-inner">
-                <div class="qmark">&ldquo;</div>
-                <p>Two souls that walked apart beneath the selfsame stars, and met at last to find they&rsquo;d always sung one song.</p>
-                <div class="qtag">#MinnieWedsPiyush</div>
+              <div class="sage-frame-inner">
+                <img src="img/couple_original.jpg" alt="Minnie and Piyush — Couple Portrait" style="object-fit:cover;object-position:center 60%"/>
+                <div class="frame-cap">Two hearts under one open sky</div>
               </div>
             </div>
           </div>
@@ -2224,7 +2224,7 @@
     const $ = s => document.querySelector(s);
 
     // 1. Background Music
-    const song = new Audio('img/vaaroon.mp3');
+    const song = new Audio('img/tenu_leke.mp3');
     song.loop = true;
     song.preload = 'auto';
     song.volume = 0.8;
